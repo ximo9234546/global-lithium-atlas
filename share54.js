@@ -1,6 +1,6 @@
 (()=>{
 const $=id=>document.getElementById(id),params=new URLSearchParams(location.search)
-let en=/^\/en(?:\.html)?\/?$/.test(location.pathname)?true:params.has('lang')?params.get('lang')==='en':localStorage.getItem('atlas-lang')==='en'
+let en=params.has('lang')?params.get('lang')==='en':/\/en(?:\.html)?\/?$/.test(location.pathname)
 const names={ask:'Ask Atlas',overview:'Market overview',profiles:'Company & country profiles',explore:'Interactive atlas',analysis:'Supply & cost lab',assets:'Global asset map',companies:'Company output & shares',trade:'Trade flows',supply:'Supply & capacity',projects:'Mines & brines',refineries:'Lithium refineries',mapping:'Ownership & offtake',models:'Trading models',pricing:'Price methodology',sources:'Sources & methods'}
 const notes={
 overview:'Global supply is a full-year forecast. Chinese production and imports cover January–October 2026. The map shows located assets only; rankings include all records.',
@@ -209,7 +209,7 @@ function snapshot(){
  return out
 }
 function link(lang=en){
- const u=new URL(location.origin+(lang?'/en.html':'/'));u.searchParams.set('lang',lang?'en':'zh');u.searchParams.set('view',JSON.stringify(snapshot()));u.hash=page;return u.href
+ const u=new URL(lang?'en.html':'./',location.href);u.searchParams.set('lang',lang?'en':'zh');u.searchParams.set('view',JSON.stringify(snapshot()));u.hash=page;return u.href
 }
 const okstr=v=>typeof v==='string'&&v.length<180&&!/[<>"'\\`&]/.test(v)
 const valid=(v,n)=>Number.isInteger(v)&&v>=0&&v<n
