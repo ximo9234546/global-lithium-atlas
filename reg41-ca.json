@@ -1,0 +1,648 @@
+[
+  {
+    "name": "North American Lithium（NAL）",
+    "company": "Elevra Lithium",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石精矿",
+    "status": "生产",
+    "capacity": "当前名义 199,000 dmt/年；扩建目标约373,000 dmt/年（规划）",
+    "resource": "储量47.2 Mt @1.12% Li₂O（2026年报，100%口径）",
+    "actual": "2026年1–9月 156,718 dmt精矿（按Q1/Q2/Q3实际加总）；2026 Q3 54,907 dmt，品位5.1% Li₂O；2026财年197,967 dmt（截至6月30日）",
+    "note": "当前100%持有；扩建规划不是已实现产能。2026前三季加总与财年实际不可相加；储量见2026年11月公司演示材料。",
+    "region": "魁北克省 Abitibi",
+    "source": {
+      "title": "Elevra Quarterly Activities Report September 2026 (SEC)",
+      "date": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739016/000114036126041227/ef20084595_ex99-2.htm"
+    },
+    "relations": [
+      {
+        "target": "LG Energy Solution",
+        "type": "包销",
+        "note": "2026-10-08签约，基础合计240,000 dmt，2026计划30,000 dmt、2027及2028各60,000 dmt、2029 90,000 dmt，市场联动价；合同量不是实际交货。",
+        "title": "Elevra Signs Spodumene Supply Agreement with LG Energy Solution",
+        "date": "2026-10-08",
+        "url": "https://www.sec.gov/Archives/edgar/data/1739016/000114036126039136/ef20083536_6k.htm"
+      }
+    ]
+  },
+  {
+    "name": "Moblan",
+    "company": "Elevra Lithium / SOQUEM",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石精矿",
+    "status": "开发",
+    "capacity": "300,000吨/年SC6（2024 DFS规划，2026-11重申）",
+    "resource": "M&I&I资源121 Mt @1.19% Li₂O；储量48.1 Mt @1.31% Li₂O（2026-11重申，100%口径；此前报告）",
+    "actual": "尚未披露商业实际产量",
+    "note": "Elevra持有60%，SOQUEM持有40%；工程开发阶段。",
+    "region": "魁北克省 Eeyou Istchee James Bay",
+    "source": {
+      "title": "Elevra November 2026 investor presentation (SEC)",
+      "date": "2026-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739016/000114036126042475/ef20085094_ex99-3.htm"
+    },
+    "relations": [
+      {
+        "target": "SOQUEM（Investissement Québec）",
+        "type": "股权",
+        "note": "40%项目权益",
+        "title": "Elevra FY2026 investor materials (SEC filing)",
+        "date": "2026-09",
+        "url": "https://www.sec.gov/Archives/edgar/data/1739016/000114036126036060/ef20081740_ex99-2.htm"
+      }
+    ]
+  },
+  {
+    "name": "Authier",
+    "company": "Elevra Lithium",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石精矿（规划）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "未披露/待核",
+    "actual": "尚未披露商业实际产量",
+    "note": "Elevra FY2026披露100%权益；研究开发阶段。",
+    "region": "魁北克省 La Motte",
+    "source": {
+      "title": "Elevra FY2026 investor materials (SEC filing)",
+      "date": "2026-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739016/000114036126036060/ef20081740_ex99-2.htm"
+    },
+    "geo": {
+      "lat": 48.36893,
+      "lon": -78.21478,
+      "precision": "技术报告矿权中心（NAD83 UTM 17N转换），非厂区",
+      "title": "Authier DFS Technical Report Summary (SEC)",
+      "date": "2024-02-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1728205/000172820524000034/ex964dfs-authier22724.htm"
+    }
+  },
+  {
+    "name": "Whabouchi",
+    "company": "Rio Tinto / Nemaska Lithium",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石精矿（规划）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "未披露/待核",
+    "actual": "尚未披露商业实际产量",
+    "note": "Rio对Whabouchi矿端方案与Galaxy替代上游方案实施战略复核，不能按原计划视为已投产。",
+    "region": "魁北克省 Nemaska",
+    "source": {
+      "title": "Rio Tinto Q3 2026 production results (SEC)",
+      "date": "2026-10-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/863064/000086306426000041/ex1prodresults.htm"
+    }
+  },
+  {
+    "name": "Galaxy / James Bay",
+    "company": "Rio Tinto",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石精矿（规划）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "未披露/待核",
+    "actual": "尚未披露商业实际产量",
+    "note": "Rio Q3披露与Whabouchi进行替代供料方案复核，勿将不同方案当作同时投产。",
+    "region": "魁北克省 James Bay",
+    "source": {
+      "title": "Rio Tinto Q3 2026 production results (SEC)",
+      "date": "2026-10-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/863064/000086306426000041/ex1prodresults.htm"
+    }
+  },
+  {
+    "name": "Bécancour",
+    "company": "Nemaska Lithium（Rio Tinto / Gouvernement du Québec）",
+    "country": "加拿大",
+    "kind": "冶炼端",
+    "feed": "锂辉石精矿",
+    "product": "氢氧化锂（规划）",
+    "status": "建设/扩建",
+    "capacity": "28,000吨LCE/年（100%综合项目名义口径）",
+    "resource": "未披露/待核",
+    "actual": "尚未披露商业实际产量",
+    "note": "2026 Q3降低建设强度、保全资产；报告预计2028首产，仍受战略复核及执行影响；矿盐端不可相加。",
+    "region": "魁北克省 Bécancour",
+    "source": {
+      "title": "Rio Tinto Q3 2026 production results (SEC)",
+      "date": "2026-10-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/863064/000086306426000041/ex1prodresults.htm"
+    },
+    "relations": [
+      {
+        "target": "Rio Tinto",
+        "type": "股权",
+        "note": "53.9% Nemaska权益",
+        "title": "Rio Tinto Q3 2026 production results (SEC)",
+        "date": "2026-10-14",
+        "url": "https://www.sec.gov/Archives/edgar/data/863064/000086306426000041/ex1prodresults.htm"
+      },
+      {
+        "target": "Gouvernement du Québec",
+        "type": "股权",
+        "note": "46.1% Nemaska权益",
+        "title": "Rio Tinto Q3 2026 production results (SEC)",
+        "date": "2026-10-14",
+        "url": "https://www.sec.gov/Archives/edgar/data/863064/000086306426000041/ex1prodresults.htm"
+      }
+    ],
+    "lce": {
+      "value": 28000,
+      "note": "综合项目100%设计，氢氧化锂按LCE披露，非实际"
+    }
+  },
+  {
+    "name": "Rose Lithium-Tantalum",
+    "company": "Critical Elements Lithium",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "化学级/技术级锂辉石精矿；钽副产",
+    "status": "开发",
+    "capacity": "224,686吨/年精矿（研究平均）；年处理矿石161万吨（设计）",
+    "resource": "未披露/待核",
+    "actual": "尚未披露商业实际产量",
+    "note": "公司2026 MD&A重申可研目标；融资/许可和建设条件尚需落实，非实际产能。",
+    "region": "魁北克省 James Bay",
+    "source": {
+      "title": "Critical Elements Lithium — MD&A period ending Feb 28, 2026",
+      "date": "2026-02-28（报告期末）",
+      "url": "https://www.cecorp.ca/wp-content/uploads/2026-02-28-MD_A_CRE.pdf"
+    }
+  },
+  {
+    "name": "Shaakichiuwaanaan / CV5",
+    "company": "PMET Resources",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "SC5.5；钽副产",
+    "status": "开发",
+    "capacity": "精矿初期最高560,000吨/年；后续约800,000吨/年（2026可研预测）",
+    "resource": "83.0 Mt probable reserve @ 1.27% Li₂O；148 ppm Ta₂O₅（2026可研）",
+    "actual": "尚未披露商业实际产量",
+    "note": "公司目标2027年末FID，尚待审批与融资；仅CV5可研，不与CV13叠加。",
+    "region": "魁北克省 Eeyou Istchee James Bay",
+    "source": {
+      "title": "PMET Resources enhanced CV5 feasibility study",
+      "date": "2026-11-10",
+      "url": "https://www.pmet.ca/news/pmet-resources-delivers-enhanced-cv5-lithium-tantalum-feasibility-study/"
+    },
+    "relations": [
+      {
+        "target": "PowerCo SE (Volkswagen Group)",
+        "type": "包销",
+        "note": "2026-11可研确认具约束力的包销条款书，10年期每年100,000吨精矿，市场指数挂钩；尚非实际交货。",
+        "title": "PMET Resources enhanced CV5 feasibility study",
+        "date": "2026-11-10",
+        "url": "https://www.pmet.ca/news/pmet-resources-delivers-enhanced-cv5-lithium-tantalum-feasibility-study/"
+      }
+    ]
+  },
+  {
+    "name": "PAK / Spark",
+    "company": "Frontier Lithium",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石精矿（规划）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "PAK/Spark组合证实及概略储量31.1 Mt @1.51% Li₂O（公司披露）",
+    "actual": "尚未披露商业实际产量",
+    "note": "2025矿山及磨选DFS，目标先推进许可；Mitsubishi Corporation参与合资。",
+    "region": "安大略省 northwestern Ontario",
+    "source": {
+      "title": "Frontier Lithium — path to production",
+      "date": "网页未标注日期",
+      "url": "https://www.frontierlithium.com/path-to-production"
+    },
+    "geo": {
+      "lat": 52.61392,
+      "lon": -93.40321,
+      "precision": "2025年可研Spark矿体地质图中心（UTM换算，矿体代表点）",
+      "title": "PAK Mine and Mill 2025 feasibility NI 43-101 — Spark deposit map",
+      "date": "2025-05-28",
+      "url": "https://minedocs.com/29/PAK-FS-05282025.pdf#page=74"
+    },
+    "relations": [
+      {
+        "target": "Mitsubishi Corporation",
+        "type": "股权",
+        "note": "公司披露合资关系；未在本条推断当前持股比例",
+        "title": "Frontier Lithium — path to production",
+        "date": "网页未标注日期",
+        "url": "https://www.frontierlithium.com/path-to-production"
+      }
+    ]
+  },
+  {
+    "name": "Frontier Ontario lithium conversion facility",
+    "company": "Frontier Lithium",
+    "country": "加拿大",
+    "kind": "冶炼端",
+    "feed": "锂辉石精矿",
+    "product": "锂盐（规划）",
+    "status": "开发",
+    "capacity": "20,000吨LCE/年（初期构想）",
+    "resource": "未披露/待核",
+    "actual": "尚未披露商业实际产量",
+    "note": "拟配套PAK矿端；目标2030年，仍为项目计划，未确认商业量产。",
+    "region": "安大略省（厂址待进一步核实）",
+    "source": {
+      "title": "Critical Minerals Forum — Frontier Lithium corporate presentation",
+      "date": "2026-02-18",
+      "url": "https://www.vbw-bayern.de/Redaktion/Frei-zugaengliche-Medien/Abteilungen-GS/Au%C3%9Fenwirtschaft/2026/Downloads/20260218_Critical-Minerals-Forum-Munich-Pitchbook-EN.pdf"
+    },
+    "lce": {
+      "value": 20000,
+      "note": "初期规划LCE，非经营产能"
+    }
+  },
+  {
+    "name": "Georgia Lake",
+    "company": "Rock Tech Lithium",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "SC6锂辉石精矿（规划）",
+    "status": "开发",
+    "capacity": "约100,000吨/年SC6（PFS规划）",
+    "resource": "未披露/待核",
+    "actual": "尚未披露商业实际产量",
+    "note": "公司2026材料列为开发项目，取决于许可及融资。目标2028起并非预测事实。",
+    "region": "安大略省 Lake Jean",
+    "source": {
+      "title": "Rock Tech Lithium investor deck Q1 2026",
+      "date": "2026-02",
+      "url": "https://rocktechlithium.com/wp-content/uploads/2026/02/RCK_InvestorDeck_Q126.pdf"
+    },
+    "geo": {
+      "lat": 49.45233,
+      "lon": -88.00339,
+      "precision": "省地勘数据库2022钻孔CON-21-01代表点（非矿权中心/厂址）",
+      "title": "Ontario Geological Survey drill hole file 20000021248",
+      "date": "2022（钻探期间）",
+      "url": "https://www.geologyontario.mndm.gov.on.ca/mndmfiles/drillhole/data/records/DrillHoleSummary_20000021248.html"
+    }
+  },
+  {
+    "name": "Red Rock converter",
+    "company": "Rock Tech Lithium",
+    "country": "加拿大",
+    "kind": "冶炼端",
+    "feed": "锂辉石精矿",
+    "product": "碳酸锂或氢氧化锂（产品方案待定）",
+    "status": "开发",
+    "capacity": "最高32,000吨LCE/年（研究规划）",
+    "resource": "未披露/待核",
+    "actual": "尚未披露商业实际产量",
+    "note": "2026-07启动DFS；2026-02公司材料中最高32,000吨LCE/年、预计2029起，仍非最终投资决定。",
+    "region": "安大略省 Red Rock",
+    "source": {
+      "title": "Rock Tech shareholder letter — DFS commenced",
+      "date": "2026-07-14",
+      "url": "https://rocktechlithium.com/en/shareholder-letter-july-2026/"
+    },
+    "lce": {
+      "value": 32000,
+      "note": "研究规划上限LCE，非实际"
+    }
+  },
+  {
+    "name": "Separation Rapids / Big Whopper",
+    "company": "Sibelco",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "透锂长石/锂辉石/锂云母",
+    "product": "含锂矿物精矿（规划）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "未披露/待核",
+    "actual": "尚未披露商业实际产量",
+    "note": "2026-04公告：Avalon出售剩余40%合资权益予Sibelco；项目运营状态仍按开发区分，不假定投产。",
+    "region": "安大略省 Kenora",
+    "source": {
+      "title": "Avalon completes Separation Rapids JV reorganization",
+      "date": "2026-04-02",
+      "url": "https://avalonadvancedmaterials.com/avalon-completes-separation-rapids-joint-venture-reorganization-becomes-debt-free-and-eliminates-potential-dilution/"
+    },
+    "geo": {
+      "lat": 50.26259,
+      "lon": -94.5655,
+      "precision": "省矿产数据库矿体位置",
+      "title": "Ontario Mineral Inventory MDI52L07SE00030",
+      "date": "2025-03-05",
+      "url": "https://www.geologyontario.mndm.gov.on.ca/mndmfiles/mdi/data/records/MDI52L07SE00030.html"
+    }
+  },
+  {
+    "name": "Lake Superior Lithium Plant",
+    "company": "Avalon Advanced Materials",
+    "country": "加拿大",
+    "kind": "冶炼端",
+    "feed": "锂矿精矿",
+    "product": "氢氧化锂（规划）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "未披露/待核",
+    "actual": "尚未披露商业实际产量",
+    "note": "加拿大政府2026项目名录列为拟建；拟处理多来源精矿，不推断既签商业供应。",
+    "region": "安大略省 Thunder Bay",
+    "source": {
+      "title": "Natural Resources Canada — Canada’s critical minerals project showcase",
+      "date": "2026-10",
+      "url": "https://prod-natural-resources.azure.cloud.nrcan-rncan.gc.ca/sites/default/files/documents/2026-10/canadas-critical-minerals-project-showcase-accessible.pdf"
+    }
+  },
+  {
+    "name": "Mangrove Lithium Delta facility",
+    "company": "Mangrove Lithium",
+    "country": "加拿大",
+    "kind": "冶炼端",
+    "feed": "含锂溶液及其他含锂原料",
+    "product": "电池级锂盐",
+    "status": "生产",
+    "capacity": "未披露/待核",
+    "resource": "未披露/待核",
+    "actual": "2026年4月商业设施开业；实际产量未披露",
+    "note": "政府2026项目名录说明电化学精炼设施开业，不把投运等同满产。",
+    "region": "不列颠哥伦比亚省 Delta",
+    "source": {
+      "title": "Natural Resources Canada — Canada’s critical minerals project showcase",
+      "date": "2026-10",
+      "url": "https://prod-natural-resources.azure.cloud.nrcan-rncan.gc.ca/sites/default/files/documents/2026-10/canadas-critical-minerals-project-showcase-accessible.pdf"
+    }
+  },
+  {
+    "name": "Seymour",
+    "company": "Green Technology Metals",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石精矿（规划）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "未披露/待核",
+    "actual": "尚未披露商业实际产量",
+    "note": "加拿大政府2026项目名录：计划作为Thunder Bay转换设施原料来源。",
+    "region": "安大略省 Armstrong",
+    "source": {
+      "title": "Natural Resources Canada — Canada’s critical minerals project showcase",
+      "date": "2026-10",
+      "url": "https://prod-natural-resources.azure.cloud.nrcan-rncan.gc.ca/sites/default/files/documents/2026-10/canadas-critical-minerals-project-showcase-accessible.pdf"
+    }
+  },
+  {
+    "name": "Root Bay",
+    "company": "Green Technology Metals",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石精矿（规划）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "未披露/待核",
+    "actual": "尚未披露商业实际产量",
+    "note": "政府项目名录中列为西部资源开发与拟建转换设施的上游支撑；非已确认供应。",
+    "region": "安大略省 Root Bay",
+    "source": {
+      "title": "Natural Resources Canada — Canada’s critical minerals project showcase",
+      "date": "2026-10",
+      "url": "https://prod-natural-resources.azure.cloud.nrcan-rncan.gc.ca/sites/default/files/documents/2026-10/canadas-critical-minerals-project-showcase-accessible.pdf"
+    },
+    "geo": {
+      "lat": 50.92461,
+      "lon": -91.57193,
+      "precision": "省矿产数据库露头采样点（GPS）",
+      "title": "Ontario Mineral Inventory MDI000000001311",
+      "date": "2023-07-17",
+      "url": "https://www.geologyontario.mndm.gov.on.ca/mndmfiles/mdi/data/records/MDI000000001311.html"
+    }
+  },
+  {
+    "name": "GT1 Thunder Bay lithium refinery",
+    "company": "Green Technology Metals",
+    "country": "加拿大",
+    "kind": "冶炼端",
+    "feed": "Seymour、Root Bay拟产精矿",
+    "product": "氢氧化锂（规划）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "未披露/待核",
+    "actual": "尚未披露商业实际产量",
+    "note": "政府2026名录列为规划项目；矿端供料是开发方案，非已发生贸易量。",
+    "region": "安大略省 Thunder Bay",
+    "source": {
+      "title": "Natural Resources Canada — Canada’s critical minerals project showcase",
+      "date": "2026-10",
+      "url": "https://prod-natural-resources.azure.cloud.nrcan-rncan.gc.ca/sites/default/files/documents/2026-10/canadas-critical-minerals-project-showcase-accessible.pdf"
+    }
+  },
+  {
+    "name": "Mavis Lake",
+    "company": "Critical Resources",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石精矿（试验）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "8.0 Mt @1.07% Li₂O（首次JORC矿产资源量）",
+    "actual": "尚未披露商业实际产量",
+    "note": "公司冶金试验获得>6% Li₂O精矿，不代表商业量产。",
+    "region": "安大略省 Dryden",
+    "source": {
+      "title": "Critical Resources — Mavis Lake lithium project",
+      "date": "网页未标注日期",
+      "url": "https://criticalresources.com.au/mavis-lake-lithium-project"
+    },
+    "geo": {
+      "lat": 49.81442,
+      "lon": -92.66933,
+      "precision": "省矿产数据库项目代表点",
+      "title": "Ontario Mineral Inventory MDI52F15SE00038",
+      "date": "2023-06-06",
+      "url": "https://www.geologyontario.mndm.gov.on.ca/mndmfiles/mdi/data/records/MDI52F15SE00038.html"
+    }
+  },
+  {
+    "name": "Tanco Mine",
+    "company": "Sinomine Resource Group / Tanco",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂精矿",
+    "status": "生产",
+    "capacity": "未披露/待核",
+    "resource": "未披露/待核",
+    "actual": "实际生产锂精矿；数量未披露/待核",
+    "note": "LCT多金属矿，官方矿山网站确认锂精矿业务；不把其他产品量折作锂产量。",
+    "region": "曼尼托巴省 Bernic Lake",
+    "source": {
+      "title": "Tantalum Mining Corporation of Canada — Tanco mine",
+      "date": "网页未标注日期",
+      "url": "https://tancomine.com/"
+    },
+    "geo": {
+      "lat": 50.42833333333333,
+      "lon": -95.45277777777778,
+      "precision": "曼尼托巴省环境许可文件所列矿区坐标",
+      "title": "Tanco Bernic Lake Mine design basis",
+      "date": "2022（2023许可文件收录）",
+      "url": "https://gov.mb.ca/sd/eal/registries/1906.2tanco/20230306_noa.pdf#page=30"
+    }
+  },
+  {
+    "name": "Southeast Manitoba Lithium Property Portfolio",
+    "company": "New Age Metals",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "锂辉石型伟晶岩（勘探）",
+    "product": "锂矿资源（勘探）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "尚无核实的矿产资源量；项目面积约20,270 ha",
+    "actual": "尚未披露商业实际产量",
+    "note": "2026-05-27 MinRes合资终止；New Age持有100%，MinRes保有2%收入特许权；这是多个矿权组成的勘探组合，不强行标单一坐标。",
+    "region": "曼尼托巴省 Winnipeg River 地区",
+    "source": {
+      "title": "New Age Metals — Lithium and rare metals projects",
+      "date": "网页未标注日期",
+      "url": "https://newagemetals.com/lithium-projects/"
+    }
+  },
+  {
+    "name": "Boardwalk",
+    "company": "LithiumBank",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "油田卤水",
+    "product": "DLE锂盐（规划）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "M&I 5.2 Mt LCE；inferred 2.8 Mt LCE；均值81.6 mg/L Li（资源估算）",
+    "actual": "尚未披露商业实际产量",
+    "note": "100%持有；环境基线调查启动，资源量不是可生产产能。",
+    "region": "艾伯塔省 South Sturgeon Lake",
+    "source": {
+      "title": "LithiumBank advances Boardwalk permitting pathway",
+      "date": "2026-09-21",
+      "url": "https://lithiumbank.ca/news/lithiumbank-advances-boardwalk-permitting-pathway-as-environmental-field-surveys-begin"
+    }
+  },
+  {
+    "name": "Park Place",
+    "company": "LithiumBank",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "油田卤水",
+    "product": "DLE锂盐（规划）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "推断15.1 Mt LCE，均值80 mg/L Li（资源估算）",
+    "actual": "尚未披露商业实际产量",
+    "note": "公司100%持有，卤水DLE开发项目；未见商业生产。",
+    "region": "艾伯塔省 Leduc / Swan Hills",
+    "source": {
+      "title": "LithiumBank — Park Place project",
+      "date": "网页未标注日期",
+      "url": "https://lithiumbank.ca/projects/park-place"
+    }
+  },
+  {
+    "name": "Clearwater / Bashaw District",
+    "company": "E3 Lithium",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "地下碳酸盐岩储层卤水",
+    "product": "氢氧化锂一水合物 LHM（规划）",
+    "status": "开发",
+    "capacity": "2024 PFS初期32,250吨LHM/年；50年平均25,850吨/年（预测）",
+    "resource": "未披露/待核",
+    "actual": "2026 Q3示范30柱项目推进；无已核实商业实际产量",
+    "note": "商业FEED和可研进行中。PFS产品量与当前实际区分。",
+    "region": "艾伯塔省 central Alberta",
+    "source": {
+      "title": "E3 Lithium Q3 2026 results",
+      "date": "2026-11",
+      "url": "https://www.e3lithium.ca/newsroom/news-releases/e3-lithium-releases-q3-2026-results-and-strengthens-path-to-commercialization"
+    },
+    "geo": {
+      "lat": 52.10769,
+      "lon": -113.72883,
+      "precision": "技术报告Bashaw矿权区中心，非计划商业设施",
+      "title": "E3 Clearwater NI 43-101 pre-feasibility technical report",
+      "date": "2024-07-29",
+      "url": "https://e3lithium.ca/_resources/reports/technical/E3-Lithium-Clearwater-Project-Technical-Report-Final-29July2024.pdf"
+    }
+  },
+  {
+    "name": "Prairie Lithium Project",
+    "company": "Prairie Lithium（原Arizona Lithium）",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "地下卤水",
+    "product": "DLE锂盐（规划）",
+    "status": "建设/扩建",
+    "capacity": "未披露/待核",
+    "resource": "指示资源量4.6 Mt LCE（公司披露）",
+    "actual": "尚未披露商业实际产量",
+    "note": "2026-07商业规模DLE设备到场；目标2026 Q4首产并不等同已实现；首期100%产品包销。",
+    "region": "萨斯喀彻温省 Estevan–Weyburn",
+    "source": {
+      "title": "Prairie Lithium commercial DLE unit arrives at site",
+      "date": "2026-07-10",
+      "url": "https://investors.prairielithium.com/announcements/d6x7Dk-north-americas-largest-commercial-dle-unit-arrives-at-site"
+    },
+    "geo": {
+      "lat": 49.21363,
+      "lon": -103.63518,
+      "precision": "JORC矿权项目中心（非加工厂）",
+      "title": "Prairie project JORC Table 1 — property center",
+      "date": "2023（JORC报告）",
+      "url": "https://www.prairielithium.com/wp-content/uploads/2024/01/02758730.pdf#page=51"
+    },
+    "relations": [
+      {
+        "target": "Hydro Lithium",
+        "type": "包销",
+        "note": "公司披露一期100%绑定包销，未据此推断交货量",
+        "title": "Prairie Lithium commercial DLE unit arrives at site",
+        "date": "2026-07-10",
+        "url": "https://investors.prairielithium.com/announcements/d6x7Dk-north-americas-largest-commercial-dle-unit-arrives-at-site"
+      }
+    ]
+  },
+  {
+    "name": "Adina",
+    "company": "Li-FT Power（收购Winsome）",
+    "country": "加拿大",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石精矿（规划）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "指示61.4 Mt @1.14% Li₂O；推断16.5 Mt @1.19% Li₂O（JORC）",
+    "actual": "尚未披露商业实际产量",
+    "note": "2026-05-21完成收购Winsome，100% Adina；相邻Galinée不重复计入此资源。",
+    "region": "魁北克省 James Bay",
+    "source": {
+      "title": "Li-FT Power — Projects",
+      "date": "网页未标注日期",
+      "url": "https://www.li-ft.com/projects/"
+    }
+  }
+]

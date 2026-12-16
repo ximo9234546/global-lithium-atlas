@@ -1,0 +1,1290 @@
+[
+  {
+    "name": "Barroso",
+    "company": "Savannah Resources",
+    "country": "葡萄牙",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石精矿",
+    "status": "开发",
+    "capacity": "18.3万吨/年精矿（2026 DFS设计）",
+    "resource": "20.0 Mt 概略矿石储量，0.99% Li₂O（2026 DFS）",
+    "actual": "未确认商业产量；不得计入实际供应",
+    "note": "2026-07 DFS（平均18.3万吨/年SC5.5、14年）；2026-12-09公告称RECAPE公众咨询12月4日结束，推进项目融资、包销、土地收购及工程；尚待审批和FID。目标2027建设、2028年底首批精矿，不是实际供给。",
+    "region": "Boticas · Vila Real",
+    "source": {
+      "title": "Savannah Resources 2026-12-09 RNS项目更新",
+      "date": "2026-12-09",
+      "url": "https://shareprices.com/rns/project-update-fzy7n5pmrqrvosw/"
+    },
+    "geo": {
+      "lat": 41.62659,
+      "lon": -7.81154,
+      "precision": "企业2017矿区图范围内代表点（WGS84 UTM29N转换，非单一矿坑）",
+      "title": "Savannah Mina Do Barroso 矿区图",
+      "date": "2017-06-23",
+      "url": "https://www.rns-pdf.londonstockexchange.com/rns/0742J_-2017-6-23.pdf#page=2"
+    }
+  },
+  {
+    "name": "Romano / Montalegre",
+    "company": "Lusorecursos Portugal Lithium",
+    "country": "葡萄牙",
+    "kind": "矿端",
+    "feed": "含锂伟晶岩",
+    "product": "锂精矿及锂盐（规划）",
+    "status": "开发",
+    "capacity": "未披露可核实项目级数据",
+    "resource": "未披露可核实项目级数据",
+    "actual": "未确认商业产量；不得计入实际供应",
+    "note": "2023有条件环境批准；2025获EU CRMA战略项目认定；未核实2026投产。",
+    "region": "Montalegre · Vila Real",
+    "source": {
+      "title": "葡萄牙环境署 Romano 环评决定",
+      "date": "2023-09-07",
+      "url": "https://siaia.apambiente.pt/ProcessoAIA/Detalhes/3442"
+    }
+  },
+  {
+    "name": "Las Navas",
+    "company": "Lithium Iberia",
+    "country": "西班牙",
+    "kind": "矿端",
+    "feed": "锂辉石伟晶岩",
+    "product": "氢氧化锂（规划）",
+    "status": "开发",
+    "capacity": "120万吨/年矿石；3万吨/年LiOH（规划）",
+    "resource": "未披露可核实项目级数据",
+    "actual": "未确认商业产量；不得计入实际供应",
+    "note": "2025获EU CRMA认定；USGS介绍规划方案，不代表2026建成。",
+    "region": "Cañaveral · Cáceres",
+    "source": {
+      "title": "USGS西班牙矿业报告",
+      "date": "网页未标发布日期（内容期2024）",
+      "url": "https://www.usgs.gov/centers/national-minerals-information-center/spain"
+    }
+  },
+  {
+    "name": "Mina Doade",
+    "company": "Recursos Minerales de Galicia / Grupo SAMCA",
+    "country": "西班牙",
+    "kind": "矿端",
+    "feed": "含锂伟晶岩",
+    "product": "锂精矿及伴生矿物",
+    "status": "开发",
+    "capacity": "50万吨/年矿石（环评规划）",
+    "resource": "未披露可核实项目级数据",
+    "actual": "未确认商业产量；不得计入实际供应",
+    "note": "地下采矿规划；2025入选EU CRMA；不视为已建设。",
+    "region": "Doade · Beariz · Ourense",
+    "source": {
+      "title": "Mina Doade 环评摘要",
+      "date": "2025-01",
+      "url": "https://minadoade.gal/wp-content/uploads/2025/04/RMG-Resumen-No-Tecnico-Impacto-Ambiental-Mina-DOADE.pdf"
+    },
+    "geo": {
+      "lat": 42.46389,
+      "lon": -8.33223,
+      "precision": "2025官方开采权边界内代表点（ETRS89 UTM29转换）",
+      "title": "Galicia 官方公报 DOG 137",
+      "date": "2025-07-18",
+      "url": "https://www.xunta.gal/dog/Publicados/2025/20250718/AnuncioG0763-110725-0009_es.pdf"
+    }
+  },
+  {
+    "name": "San José / Valdeflórez",
+    "company": "Infinity Metals（原Infinity Lithium） / Castilla Mining",
+    "country": "西班牙",
+    "kind": "矿端",
+    "feed": "含锂云母岩石",
+    "product": "锂盐（历史规划）",
+    "status": "待复核",
+    "capacity": "新许可未获批准；规划产能不计有效产能",
+    "resource": "2026-06-30公司资源估算未变；未在本条录入数值",
+    "actual": "未确认商业产量",
+    "note": "2026年7/8月Extremadura政府拒绝San José开采特许申请；公司已提出上诉并递交新调查许可申请。不能视为持续获批开发或施工。2026年Q3企业公告及2026-09-21年报（https://announcements.asx.com.au/asxpdf/20260921/pdf/074bbzclzjzkwz.pdf#page=11）核实。",
+    "region": "Cáceres · Extremadura",
+    "source": {
+      "title": "Infinity Metals 2026-09-30季度报告",
+      "date": "2026-10",
+      "url": "https://wcsecure.weblink.com.au/pdf/INF/03150538.pdf#page=3"
+    },
+    "relations": [
+      {
+        "target": "Valoriza Minería",
+        "type": "股权",
+        "note": "截至2026-09-30，Infinity持项目75%受益权益；矿权在合资结构下。",
+        "title": "Infinity 9月季度矿权表",
+        "date": "2026-10",
+        "url": "https://wcsecure.weblink.com.au/pdf/INF/03150538.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "name": "AGELI",
+    "company": "Eramet / Électricité de Strasbourg",
+    "country": "法国",
+    "kind": "矿端",
+    "feed": "地热卤水 / DLE",
+    "product": "碳酸锂（规划）",
+    "status": "开发",
+    "capacity": "1.5万吨/年电池级Li₂CO₃（目标）",
+    "resource": "未披露可核实项目级数据",
+    "actual": "未确认商业产量；不得计入实际供应",
+    "note": "阿尔萨斯地热卤水直接提锂；仍在开发。",
+    "region": "Alsace · Grand Est",
+    "source": {
+      "title": "Eramet AGELI 项目介绍",
+      "date": "2026-10-26",
+      "url": "https://www.eramet.com/en/activities/ageli-geothermal-lithium/"
+    },
+    "relations": [
+      {
+        "target": "Électricité de Strasbourg",
+        "type": "技术合作",
+        "note": "联合开发地热卤水提锂。",
+        "title": "Eramet AGELI 项目介绍",
+        "date": "2026-10-26",
+        "url": "https://www.eramet.com/en/activities/ageli-geothermal-lithium/"
+      }
+    ],
+    "lce": {
+      "value": 15000,
+      "note": "规划碳酸锂产能，非实际"
+    }
+  },
+  {
+    "name": "Lithium de France",
+    "company": "Arverne / Lithium de France",
+    "country": "法国",
+    "kind": "矿端",
+    "feed": "地热卤水 / DLE",
+    "product": "电池级碳酸锂",
+    "status": "开发",
+    "capacity": "2.7万吨/年Li₂CO₃（DFS峰值，预计2033完整投产）",
+    "resource": "26 Mt LCE指示+推断资源；180 mg/L Li（DFS）",
+    "actual": "未确认商业产量；不得计入实际供应",
+    "note": "12月DFS披露初产目标2028年；先导双井数据不等于产量。",
+    "region": "Northern Alsace · Upper Rhine Graben",
+    "source": {
+      "title": "Arverne Lithium de France DFS",
+      "date": "2026-12-07",
+      "url": "https://arverne.earth/wp-content/uploads/2026/12/PR_Arverne_DFS_results__EN.pdf"
+    },
+    "relations": [
+      {
+        "target": "Equinor Ventures",
+        "type": "股权",
+        "note": "Arverne 73.83%，Equinor 24.40%，其他股东1.77%。",
+        "title": "Arverne Lithium de France DFS",
+        "date": "2026-12-07",
+        "url": "https://arverne.earth/wp-content/uploads/2026/12/PR_Arverne_DFS_results__EN.pdf"
+      },
+      {
+        "target": "Renault Group",
+        "type": "包销",
+        "note": "5年合计25,000 t LCE长期供应合同。",
+        "title": "Arverne Lithium de France DFS",
+        "date": "2026-12-07",
+        "url": "https://arverne.earth/wp-content/uploads/2026/12/PR_Arverne_DFS_results__EN.pdf"
+      }
+    ],
+    "lce": {
+      "value": 27000,
+      "note": "DFS峰值规划，非实际"
+    }
+  },
+  {
+    "name": "Cínovec",
+    "company": "Geomet / European Metals / ČEZ",
+    "country": "捷克",
+    "kind": "矿端",
+    "feed": "含锂云母（zinnwaldite）",
+    "product": "电池级碳酸锂（规划）",
+    "status": "开发",
+    "capacity": "3.75万吨/年碳酸锂（DFS）",
+    "resource": "54.4 Mt 证实+概略矿石储量，0.58% Li₂O（2025 DFS）",
+    "actual": "未确认商业产量；不得计入实际供应",
+    "note": "使用2025年12月DFS的新碳酸锂方案（不是旧氢氧化锂方案）。",
+    "region": "Cínovec · Ústí nad Labem",
+    "source": {
+      "title": "European Metals ASX 11月公告",
+      "date": "2026-11-16",
+      "url": "https://company-announcements.afr.com/asx/emh/2119b119-e142-11f1-875f-124ac9d8af37.pdf#page=3"
+    },
+    "relations": [
+      {
+        "target": "ČEZ / SD",
+        "type": "股权",
+        "note": "ČEZ旗下SD 57.38%，European Metals 42.62%。",
+        "title": "European Metals ASX 11月公告",
+        "date": "2026-11-16",
+        "url": "https://company-announcements.afr.com/asx/emh/2119b119-e142-11f1-875f-124ac9d8af37.pdf#page=3"
+      }
+    ],
+    "lce": {
+      "value": 37500,
+      "note": "DFS规划，非实际"
+    },
+    "geo": {
+      "lat": 50.72109,
+      "lon": 13.76562,
+      "precision": "已完成钻孔CIS-20（S-JTSK Krovak转换，矿区代表点）",
+      "title": "European Metals 钻孔公告表1",
+      "date": "2021-02-02",
+      "url": "https://www.europeanmet.com/wp-content/uploads/02-Feb-2021-Measured-Resource-Drilling-Update.pdf"
+    }
+  },
+  {
+    "name": "Wolfsberg",
+    "company": "Critical Metals Corp / European Lithium",
+    "country": "奥地利",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "氢氧化锂（规划）",
+    "status": "开发",
+    "capacity": "未披露可核实项目级数据",
+    "resource": "12.88 Mt @1.0% Li₂O（Zone 1）",
+    "actual": "未确认商业产量；不得计入实际供应",
+    "note": "2025年末涉及EIA豁免裁决；2026年1月仍处法律程序；不可视为已建设。",
+    "region": "Koralpe · Carinthia",
+    "source": {
+      "title": "Critical Metals Corp 1月业务进展",
+      "date": "2026-01-22",
+      "url": "https://www.criticalmetalscorp.com/wp-content/uploads/2026/01/Critical-Metals-Corp-Business-Update-Call-Transcript-1.22.26.pdf"
+    },
+    "relations": [
+      {
+        "target": "BMW",
+        "type": "包销",
+        "note": "公司披露长期承购和1,500万美元预付款安排，交付受项目条件约束。",
+        "title": "Critical Metals Corp 1月业务进展",
+        "date": "2026-01-22",
+        "url": "https://www.criticalmetalscorp.com/wp-content/uploads/2026/01/Critical-Metals-Corp-Business-Update-Call-Transcript-1.22.26.pdf"
+      }
+    ],
+    "geo": {
+      "lat": 46.83638888888889,
+      "lon": 14.988055555555555,
+      "precision": "项目区概略经纬度（技术报告）",
+      "title": "Wolfsberg Technical Report ASX",
+      "date": "2016-07-01",
+      "url": "https://announcements.asx.com.au/asxpdf/20160701/pdf/43893wlmfgpgtz.pdf#page=103"
+    }
+  },
+  {
+    "name": "Jadar",
+    "company": "Rio Tinto / Rio Sava Exploration",
+    "country": "塞尔维亚",
+    "kind": "矿端",
+    "feed": "沉积型锂硼矿（jadarite）",
+    "product": "碳酸锂（历史规划）",
+    "status": "暂停",
+    "capacity": "未披露可核实项目级数据",
+    "resource": "未披露可核实项目级数据",
+    "actual": "未确认商业产量；不得计入实际供应",
+    "note": "官方项目页注明care and maintenance；不纳入近期新增供应。",
+    "region": "Jadar valley · Loznica",
+    "source": {
+      "title": "Rio Tinto Jadar 项目页面",
+      "date": "网页未标发布日期",
+      "url": "https://www.riotinto.com/operations/europe-me/jadar"
+    }
+  },
+  {
+    "name": "Zinnwald",
+    "company": "Zinnwald Lithium",
+    "country": "德国",
+    "kind": "矿端",
+    "feed": "含锂云母（zinnwaldite）",
+    "product": "氢氧化锂一水合物（LHM）",
+    "status": "开发",
+    "capacity": "1.8万吨/年一期；3.51万吨/年峰值（PFS）",
+    "resource": "193.5 Mt @2,220 ppm Li（M&I）；128 Mt @2,056 ppm Li储量（PFS）",
+    "actual": "未确认商业产量；不得计入实际供应",
+    "note": "2026-10获第二批EU CRMA战略项目认定。",
+    "region": "Zinnwald · Saxony",
+    "source": {
+      "title": "Zinnwald 2025年度审计报告（2026提交）",
+      "date": "2026（2025报告期）",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/10829496/filing-history/MzUxNDk0Njk4NmFkaXF6a2N4/document#page=10"
+    },
+    "geo": {
+      "lat": 50.73965,
+      "lon": 13.76839,
+      "precision": "技术报告矿体边角坐标中点（Gauss-Krueger 5带转换）",
+      "title": "Zinnwald Technical Report 2020",
+      "date": "2020-09-20",
+      "url": "https://bacanoralithium.com/_userfiles/pages/files/documents/lizinnwald_ni_43101_update_20200920.pdf"
+    }
+  },
+  {
+    "name": "EMILI / Beauvoir",
+    "company": "Imerys Beauvoir",
+    "country": "法国",
+    "kind": "矿端",
+    "feed": "含锂云母花岗岩",
+    "product": "氢氧化锂（规划）",
+    "status": "开发",
+    "capacity": "3.4万吨/年LiOH（规划）",
+    "resource": "未披露可核实项目级数据",
+    "actual": "未确认商业产量；不得计入实际供应",
+    "note": "2026年2月公布法国政府参股；一体化项目未形成商业产量。 2026-10-20政府正式授予矿业特许权，至2075-05-23；不等于商业生产。",
+    "region": "Échassières · Allier",
+    "source": {
+      "title": "Imerys 法国政府参股EMILI公告",
+      "date": "2026-02-11",
+      "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/02/11/cpr03_lesechos_16165_1388041_Imeryscommuniquedepresse_prise_participation_Etat_Franais_Projet_lithium_Emili_VF_.docx_3.pdf"
+    },
+    "relations": [
+      {
+        "target": "法国政府",
+        "type": "股权",
+        "note": "France 2030框架下公布参股。",
+        "title": "Imerys 法国政府参股EMILI公告",
+        "date": "2026-02-11",
+        "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/02/11/cpr03_lesechos_16165_1388041_Imeryscommuniquedepresse_prise_participation_Etat_Franais_Projet_lithium_Emili_VF_.docx_3.pdf"
+      }
+    ],
+    "geo": {
+      "lat": 46.16952,
+      "lon": 2.95464,
+      "precision": "2026政府采矿许可多边形内代表点（RGF93 Lambert93转换）",
+      "title": "法国政府 Beauvoir 采矿特许法令2026-969",
+      "date": "2026-10-20",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055002699"
+    }
+  },
+  {
+    "name": "Trelavour",
+    "company": "Cornish Lithium",
+    "country": "英国",
+    "kind": "矿端",
+    "feed": "含锂云母花岗岩",
+    "product": "电池级氢氧化锂（规划）",
+    "status": "开发",
+    "capacity": "1万吨/年LiOH（目标上限）",
+    "resource": "未披露可核实项目级数据",
+    "actual": "未确认商业产量；不得计入实际供应",
+    "note": "2026年6月政府指定环境署牵头监管，拟开发原高岭土采坑。",
+    "region": "St Dennis · Cornwall",
+    "source": {
+      "title": "英国环境署监管公告",
+      "date": "2026-06-04",
+      "url": "https://www.gov.uk/government/news/ea-to-lead-environmental-regulation-of-trelavour-lithium-project"
+    },
+    "geo": {
+      "lat": 50.37983,
+      "lon": -4.87779,
+      "precision": "采坑进场道路申请坐标（British National Grid转换，非加工厂）",
+      "title": "规划申请 PP-12520027",
+      "date": "2023-11-27",
+      "url": "https://docs.planning.org.uk/20231127/5/S2O822FGG2100/5xy49p6ndv06mewx.pdf#page=1"
+    }
+  },
+  {
+    "name": "United Downs / GEL",
+    "company": "Geothermal Engineering Ltd (GEL)",
+    "country": "英国",
+    "kind": "矿端",
+    "feed": "地热卤水 / DLE",
+    "product": "技术级碳酸锂（示范）",
+    "status": "开发",
+    "capacity": "100吨/年示范设施（设计）；2,000吨/年为2029目标",
+    "resource": "未披露可核实项目级数据",
+    "actual": "2026年2月投运示范厂；9月检测达到技术级99.3%纯度门槛；实际商业销售吨数未披露",
+    "note": "2026年9月技术级样品达标；11月递交相邻地块商业锂设施规划申请，生产目标2029约2,000吨/年。原有地热发电不是锂商业产量。",
+    "region": "United Downs · Cornwall",
+    "source": {
+      "title": "GEL 建设Cornwall首座DLE商业设施公告",
+      "date": "2026-11-29",
+      "url": "https://gel.energy/building-cornwalls-first-direct-lithium-extraction-plant/"
+    },
+    "geo": {
+      "lat": 50.2291,
+      "lon": -5.166,
+      "precision": "United Downs地热电站场址（非独立化工厂）",
+      "title": "Global Energy Monitor United Downs 地热项目",
+      "date": "2026",
+      "url": "https://www.gem.wiki/United_Downs_geothermal_power_plant"
+    }
+  },
+  {
+    "name": "Altmark Lithium Extraction (ALE)",
+    "company": "Neptune Energy Innovations",
+    "country": "德国",
+    "kind": "矿端",
+    "feed": "深层沉积盆地卤水 / DLE",
+    "product": "氯化锂中间液；后续碳酸锂/氢氧化锂",
+    "status": "开发",
+    "capacity": "2.5万吨/年LCE（2030年代目标）；中试卤水1,000 L/日",
+    "resource": "43 Mt LCE（企业披露；未作独立可采储量复核）",
+    "actual": "未确认商业产量；不得计入实际供应",
+    "note": "2026-08二期DLE中试；2026-10获EU CRMA战略项目认定；拟2030起商业化。",
+    "region": "Altmark · Saxony-Anhalt",
+    "source": {
+      "title": "Neptune Altmark DLE 二期试验公告",
+      "date": "2026-08-13",
+      "url": "https://www.neptuneenergy.de/en/media-centre/neptune-energy-launches-pilot-phase-ii-for-lithium-from-the-altmark-region"
+    },
+    "relations": [
+      {
+        "target": "Fraunhofer IEG",
+        "type": "技术合作",
+        "note": "DLE吸附工艺中试。",
+        "title": "Neptune Altmark DLE 二期试验公告",
+        "date": "2026-08-13",
+        "url": "https://www.neptuneenergy.de/en/media-centre/neptune-energy-launches-pilot-phase-ii-for-lithium-from-the-altmark-region"
+      },
+      {
+        "target": "Evonik Catalysts",
+        "type": "技术合作",
+        "note": "吸附剂和现场工艺支持。",
+        "title": "Neptune Altmark DLE 二期试验公告",
+        "date": "2026-08-13",
+        "url": "https://www.neptuneenergy.de/en/media-centre/neptune-energy-launches-pilot-phase-ii-for-lithium-from-the-altmark-region"
+      }
+    ],
+    "lce": {
+      "value": 25000,
+      "note": "2030年代目标"
+    }
+  },
+  {
+    "name": "Weardale / Eastgate",
+    "company": "Weardale Lithium",
+    "country": "英国",
+    "kind": "矿端",
+    "feed": "地热卤水 / DLE",
+    "product": "碳酸锂（规划）",
+    "status": "开发",
+    "capacity": "至少10,000吨/年碳酸锂（远期商业目标，不是示范设计或已运营产能）",
+    "resource": "未披露可核实项目级数据",
+    "actual": "截至2026-11无核实商业锂盐产量",
+    "note": "2025年2月取得Eastgate示范设施规划许可；2026年4月正式获DRIVE35可行性研究资助，用于地热卤水场勘察；2026年11月获得50万英镑地方政府授予的资助（当地报道）。仍未证明商业投产。",
+    "region": "Eastgate · County Durham",
+    "source": {
+      "title": "Weardale Lithium DRIVE35 Scale-Up Funding 公司RNS",
+      "date": "2026-04-10",
+      "url": "https://www.lse.co.uk/rns/weardale-lithium-secures-drive35-scale-up-funding-gxfqxetrv9jxw0s.html"
+    },
+    "geo": {
+      "lat": 54.738075,
+      "lon": -2.086539,
+      "precision": "Eastgate No.2既有地热勘探井 NY94526 38126 (BNG转WGS84)，项目使用既有井；非拟建厂",
+      "title": "Chloride waters of Great Britain revisited; Eastgate No.2 grid reference",
+      "date": "2015",
+      "url": "https://eprints.gla.ac.uk/106365/7/106365.pdf#page=4"
+    }
+  },
+  {
+    "name": "Northern Pennine Orefield",
+    "company": "Northern Lithium",
+    "country": "英国",
+    "kind": "矿端",
+    "feed": "深层卤水 / DLE",
+    "product": "电池级锂盐（目标）",
+    "status": "开发",
+    "capacity": "2027年初期500吨/年LCE；2035年20,000+吨/年远期目标（2025-10公司合作公告）",
+    "resource": "未披露可核实项目级数据",
+    "actual": "2025年1–4月现场DLE示范处理350万升卤水（1.98吨LCE含量，不等于实际商品产出）；商业生产尚未确认",
+    "note": "2026-06技术商发布示范试验结果；2025年10月与Kurita、Evove签署独家合作覆盖首批至少5,000吨LCE；首套商业装置预计2027年底交付。2026年10月当地报道Ludwell Farm规划申请，不等同获批。",
+    "region": "Northern Pennines · County Durham",
+    "source": {
+      "title": "Evove现场示范公告",
+      "date": "2026-06-02",
+      "url": "https://www.evove.tech/dle-onsite-demo/"
+    },
+    "relations": [
+      {
+        "target": "Kurita",
+        "type": "技术合作",
+        "note": "与Evove联合交付模组设备，独家合作覆盖首批至少5,000吨LCE。",
+        "title": "Northern Lithium 公司合作公告",
+        "date": "2025-10-15",
+        "url": "https://www.northernlithium.co.uk/northern-lithium-announces-partnership-with-kurita-and-evove-to-deliver-commercial-uk-lithium-production-from-2027/"
+      },
+      {
+        "target": "Evove",
+        "type": "技术合作",
+        "note": "DLE膜技术及现场示范装置。",
+        "title": "Northern Lithium 公司合作公告",
+        "date": "2025-10-15",
+        "url": "https://www.northernlithium.co.uk/northern-lithium-announces-partnership-with-kurita-and-evove-to-deliver-commercial-uk-lithium-production-from-2027/"
+      }
+    ]
+  },
+  {
+    "name": "Bergby",
+    "company": "NordX Metals (formerly United Lithium)",
+    "country": "瑞典",
+    "kind": "矿端",
+    "feed": "锂辉石伟晶岩",
+    "product": "锂矿（勘探）",
+    "status": "开发",
+    "capacity": "未披露可核实项目级数据",
+    "resource": "5条钻探证实伟晶岩；未核实合规资源吨位",
+    "actual": "未确认商业产量；不得计入实际供应",
+    "note": "7,897 ha，累计钻探超16 km；钻孔品位不等于资源品位。",
+    "region": "Gävleborg · Bergby",
+    "source": {
+      "title": "NordX Metals Bergby 投资者资料",
+      "date": "2026-08-11",
+      "url": "https://nordxmetals.com/wp-content/uploads/2026/08/NordX-Metal-Corp-August-11-2026.pdf#page=12"
+    },
+    "geo": {
+      "lat": 60.98711,
+      "lon": 17.07667,
+      "precision": "历史勘探钻孔BBY23132（SWEREF 99 TM/UTM33换算，矿区代表点）",
+      "title": "United Lithium 2023年11月钻孔公告",
+      "date": "2023-11-21",
+      "url": "https://www.globenewswire.com/news-release/2023/11/21/2784012/0/en/United-Lithium-Discovers-Three-New-Spodumene-Pegmatites-Drilling-Returns-1-92-Li-O-over-26-8-m-and-1-54-Li-O-over-28-m-at-Bergby-Sweden.html"
+    }
+  },
+  {
+    "name": "Järkvissle",
+    "company": "Asera Mining",
+    "country": "瑞典",
+    "kind": "矿端",
+    "feed": "含锂硬岩",
+    "product": "锂矿（规划）",
+    "status": "开发",
+    "capacity": "未披露可核实项目级数据",
+    "resource": "未披露可核实项目级数据",
+    "actual": "未确认商业产量；不得计入实际供应",
+    "note": "地方政府确认企业申请建设矿山；审批在主管部门和法院，不能视为已获采矿许可。",
+    "region": "Liden · Sundsvall",
+    "source": {
+      "title": "Sundsvall 市政府矿业申请",
+      "date": "网页未标发布日期",
+      "url": "https://sundsvall.se/kommun/samhallsplanering-och-trafik/samhallsbyggnad-och-planering/ansokan-om-gruvverksamhet-i-jarkvissle"
+    }
+  },
+  {
+    "name": "Avalonia",
+    "company": "Blackstairs Lithium Ltd",
+    "country": "爱尔兰",
+    "kind": "矿端",
+    "feed": "含锂伟晶岩",
+    "product": "锂矿（勘探）",
+    "status": "开发",
+    "capacity": "未披露可核实项目级数据",
+    "resource": "11个勘探许可，297.16 km²（面积不是资源量）",
+    "actual": "未确认商业产量；不得计入实际供应",
+    "note": "East Carlow / South Wicklow锂勘探；未核实商业运营。",
+    "region": "Carlow · Wicklow",
+    "source": {
+      "title": "Blackstairs Lithium Avalonia 项目",
+      "date": "网页未标发布日期",
+      "url": "https://avalonia.ie/avalonia-project/"
+    }
+  },
+  {
+    "name": "Keliber",
+    "company": "Keliber / Sibanye-Stillwater",
+    "country": "芬兰",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石精矿 / 氢氧化锂（一体化）",
+    "status": "重启/爬坡",
+    "capacity": "一体化总览：Päiväneva选矿厂20万吨/年精矿（官网估计）；Kokkola炼厂1.5万吨/年LHM（设计）。与子项目重复，不得再累计。",
+    "resource": "截至2025-12-31，100%口径矿石储量约1300万吨（0.97% Li₂O，311kt LCE），资源量（不含储量）329kt LCE；来源：2025年SEC储量披露 https://www.sec.gov/Archives/edgar/data/1786909/000162828026008361/ss_edgarx31xdecx2025.htm",
+    "actual": "截至2026 Q3矿石库存33万吨（实际库存，非产量）；实际精矿与锂盐吨位未披露于本公告",
+    "note": "一体化项目总览，不是单矿。2026 Q1 Syväjärvi开始采矿；Q3选矿热调试持续，全年精矿指引1.5–2万吨（预测），Kokkola冶炼端等待开工时点决议。选矿设计官网 https://www.sibanyestillwater.com/business/europe/keliber/lithium-project/；七矿床及选厂明细单列，母子条目不可加总。",
+    "region": "Central Ostrobothnia · Syväjärvi / Rapasaari",
+    "source": {
+      "title": "Sibanye-Stillwater 2026 Q3 6-K 运营更新",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000162828026070527/form6-kq3.htm"
+    },
+    "relations": [
+      {
+        "target": "Finnish Minerals Group",
+        "type": "股权",
+        "note": "2025报告：Sibanye 79.82%、FMG 20%，余为小股东。",
+        "title": "Sibanye 2025矿产资源及储量报告",
+        "date": "2026-04（2025统计，含2026进展）",
+        "url": "https://reports.sibanyestillwater.com/2025/download/SSW-RR25.pdf#page=96"
+      },
+      {
+        "target": "Keliber Kokkola",
+        "type": "原料供应",
+        "note": "自有矿和Päiväneva选矿拟向Kokkola炼厂供料。",
+        "title": "Sibanye 2025矿产资源及储量报告",
+        "date": "2026-04（2025统计，含2026进展）",
+        "url": "https://reports.sibanyestillwater.com/2025/download/SSW-RR25.pdf#page=96"
+      }
+    ],
+    "overviewOnly": true
+  },
+  {
+    "name": "Lionheart / Upper Rhine",
+    "company": "Vulcan Energy",
+    "country": "德国",
+    "kind": "矿端",
+    "feed": "地热卤水 / DLE",
+    "product": "电池级氢氧化锂",
+    "status": "建设/扩建",
+    "capacity": "2.4万吨/年LiOH（一期设计）",
+    "resource": "未披露可核实项目级数据",
+    "actual": "未确认商业产量；不得计入实际供应",
+    "note": "2026-12-11宣布Frankfurt Höchst化工厂桩基及土建提前开始；未形成商业锂盐供应。",
+    "region": "Upper Rhine Valley · Landau",
+    "source": {
+      "title": "Vulcan Energy 12月ASX公告",
+      "date": "2026-12-11",
+      "url": "https://company-announcements.afr.com/asx/vul/c6d2bd22-f4df-11f1-9708-16eadd4e4fcd.pdf#page=1"
+    },
+    "relations": [
+      {
+        "target": "Lionheart",
+        "type": "原料供应",
+        "note": "Landau地热卤水提锂中间液拟进入Frankfurt Höchst化工厂。",
+        "title": "Vulcan Energy 12月ASX公告",
+        "date": "2026-12-11",
+        "url": "https://company-announcements.afr.com/asx/vul/c6d2bd22-f4df-11f1-9708-16eadd4e4fcd.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "name": "Keliber Syväjärvi",
+    "company": "Keliber / Sibanye-Stillwater",
+    "country": "芬兰",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石原矿（供应Päiväneva）",
+    "status": "重启/爬坡",
+    "capacity": "未披露独立名义产能（母子资产不加总）",
+    "resource": "资源储量计入Keliber总览；此处不重复累计",
+    "actual": "未披露独立2026年产量",
+    "note": "2026年2月首次爆破，Q1开始采矿。Q3披露矿石库存为一体化项目口径，未单独披露本矿吨位。首采矿与Rapasaari合计规划约18年。 属于Keliber一体化项目子矿床/规划矿山，不作为独立新增产能。",
+    "region": "Central Ostrobothnia",
+    "source": {
+      "title": "Sibanye-Stillwater 2026 Q3 6-K 运营更新",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000162828026070527/form6-kq3.htm"
+    },
+    "geo": {
+      "lat": 63.661232,
+      "lon": 23.804776,
+      "precision": "S-K 1300技术报告矿区/设施中心点，ETRS-TM35FIN (EPSG:3067) 转 WGS84",
+      "title": "Keliber S-K 1300 Technical Report Summary §2.1",
+      "date": "2025-04-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+    },
+    "relations": [
+      {
+        "target": "Keliber Päiväneva Concentrator",
+        "type": "原料供应",
+        "note": "一体化项目规划矿石供应；非另计独立产能",
+        "title": "Keliber S-K 1300技术报告",
+        "date": "2025-04-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+      }
+    ]
+  },
+  {
+    "name": "Keliber Rapasaari",
+    "company": "Keliber / Sibanye-Stillwater",
+    "country": "芬兰",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石原矿（供应Päiväneva）",
+    "status": "开发",
+    "capacity": "未披露独立名义产能（母子资产不加总）",
+    "resource": "资源储量计入Keliber总览；此处不重复累计",
+    "actual": "未披露独立2026年产量",
+    "note": "与Syväjärvi为首期规划两主矿之一，已开展详细露天采矿规划；未核实独立商业开采及产量。2025技术报告指出部分环境许可事项需追加许可。 属于Keliber一体化项目子矿床/规划矿山，不作为独立新增产能。",
+    "region": "Central Ostrobothnia",
+    "source": {
+      "title": "Keliber S-K1300技术报告；后期许可/开发状态",
+      "date": "2025-04-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+    },
+    "geo": {
+      "lat": 63.650822,
+      "lon": 23.842652,
+      "precision": "S-K 1300技术报告矿区/设施中心点，ETRS-TM35FIN (EPSG:3067) 转 WGS84",
+      "title": "Keliber S-K 1300 Technical Report Summary §2.1",
+      "date": "2025-04-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+    },
+    "relations": [
+      {
+        "target": "Keliber Päiväneva Concentrator",
+        "type": "原料供应",
+        "note": "一体化项目规划矿石供应；非另计独立产能",
+        "title": "Keliber S-K 1300技术报告",
+        "date": "2025-04-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+      }
+    ]
+  },
+  {
+    "name": "Keliber Länttä",
+    "company": "Keliber / Sibanye-Stillwater",
+    "country": "芬兰",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石原矿（供应Päiväneva）",
+    "status": "开发",
+    "capacity": "未披露独立名义产能（母子资产不加总）",
+    "resource": "资源储量计入Keliber总览；此处不重复累计",
+    "actual": "未披露独立2026年产量",
+    "note": "后期备选矿床，2025技术报告明确需更新环境及水许可、建设基础设施，非近期产量来源。 属于Keliber一体化项目子矿床/规划矿山，不作为独立新增产能。",
+    "region": "Central Ostrobothnia",
+    "source": {
+      "title": "Keliber S-K1300技术报告；后期许可/开发状态",
+      "date": "2025-04-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+    },
+    "geo": {
+      "lat": 63.620886,
+      "lon": 24.142652,
+      "precision": "S-K 1300技术报告矿区/设施中心点，ETRS-TM35FIN (EPSG:3067) 转 WGS84",
+      "title": "Keliber S-K 1300 Technical Report Summary §2.1",
+      "date": "2025-04-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+    },
+    "relations": [
+      {
+        "target": "Keliber Päiväneva Concentrator",
+        "type": "原料供应",
+        "note": "一体化项目规划矿石供应；非另计独立产能",
+        "title": "Keliber S-K 1300技术报告",
+        "date": "2025-04-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+      }
+    ]
+  },
+  {
+    "name": "Keliber Outovesi",
+    "company": "Keliber / Sibanye-Stillwater",
+    "country": "芬兰",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石原矿（供应Päiväneva）",
+    "status": "开发",
+    "capacity": "未披露独立名义产能（母子资产不加总）",
+    "resource": "资源储量计入Keliber总览；此处不重复累计",
+    "actual": "未披露独立2026年产量",
+    "note": "后期备选矿床，2025技术报告明确需许可及基础设施，非近期产量来源。 属于Keliber一体化项目子矿床/规划矿山，不作为独立新增产能。",
+    "region": "Central Ostrobothnia",
+    "source": {
+      "title": "Keliber S-K1300技术报告；后期许可/开发状态",
+      "date": "2025-04-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+    },
+    "geo": {
+      "lat": 63.665853,
+      "lon": 23.736952,
+      "precision": "S-K 1300技术报告矿区/设施中心点，ETRS-TM35FIN (EPSG:3067) 转 WGS84",
+      "title": "Keliber S-K 1300 Technical Report Summary §2.1",
+      "date": "2025-04-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+    },
+    "relations": [
+      {
+        "target": "Keliber Päiväneva Concentrator",
+        "type": "原料供应",
+        "note": "一体化项目规划矿石供应；非另计独立产能",
+        "title": "Keliber S-K 1300技术报告",
+        "date": "2025-04-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+      }
+    ]
+  },
+  {
+    "name": "Keliber Emmes",
+    "company": "Keliber / Sibanye-Stillwater",
+    "country": "芬兰",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石原矿（供应Päiväneva）",
+    "status": "开发",
+    "capacity": "未披露独立名义产能（母子资产不加总）",
+    "resource": "资源储量计入Keliber总览；此处不重复累计",
+    "actual": "未披露独立2026年产量",
+    "note": "后期备选矿床，地下采矿方案；2025技术报告指出需重新许可，不是近期商业供给。 属于Keliber一体化项目子矿床/规划矿山，不作为独立新增产能。",
+    "region": "Central Ostrobothnia",
+    "source": {
+      "title": "Keliber S-K1300技术报告；后期许可/开发状态",
+      "date": "2025-04-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+    },
+    "geo": {
+      "lat": 63.6724,
+      "lon": 23.579542,
+      "precision": "S-K 1300技术报告矿区/设施中心点，ETRS-TM35FIN (EPSG:3067) 转 WGS84",
+      "title": "Keliber S-K 1300 Technical Report Summary §2.1",
+      "date": "2025-04-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+    },
+    "relations": [
+      {
+        "target": "Keliber Päiväneva Concentrator",
+        "type": "原料供应",
+        "note": "一体化项目规划矿石供应；非另计独立产能",
+        "title": "Keliber S-K 1300技术报告",
+        "date": "2025-04-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+      }
+    ]
+  },
+  {
+    "name": "Keliber Leviäkangas",
+    "company": "Keliber / Sibanye-Stillwater",
+    "country": "芬兰",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石原矿（供应Päiväneva）",
+    "status": "开发",
+    "capacity": "未披露独立名义产能（母子资产不加总）",
+    "resource": "资源储量计入Keliber总览；此处不重复累计",
+    "actual": "未披露独立2026年产量",
+    "note": "2025年资源量更新包含此矿床勘探增量，尚非独立在产矿山。 属于Keliber一体化项目子矿床/规划矿山，不作为独立新增产能。",
+    "region": "Central Ostrobothnia",
+    "source": {
+      "title": "Sibanye-Stillwater 2025年资源储量披露",
+      "date": "2026-02（2025年底口径）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000162828026008361/ss_edgarx31xdecx2025.htm"
+    },
+    "geo": {
+      "lat": 63.636213,
+      "lon": 23.732034,
+      "precision": "S-K 1300技术报告矿区/设施中心点，ETRS-TM35FIN (EPSG:3067) 转 WGS84",
+      "title": "Keliber S-K 1300 Technical Report Summary §2.1",
+      "date": "2025-04-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+    },
+    "relations": [
+      {
+        "target": "Keliber Päiväneva Concentrator",
+        "type": "原料供应",
+        "note": "一体化项目规划矿石供应；非另计独立产能",
+        "title": "Keliber S-K 1300技术报告",
+        "date": "2025-04-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+      }
+    ]
+  },
+  {
+    "name": "Keliber Tuoreetsaaret",
+    "company": "Keliber / Sibanye-Stillwater",
+    "country": "芬兰",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石原矿（供应Päiväneva）",
+    "status": "开发",
+    "capacity": "未披露独立名义产能（母子资产不加总）",
+    "resource": "资源储量计入Keliber总览；此处不重复累计",
+    "actual": "未披露独立2026年产量",
+    "note": "2025年资源量更新包含此矿床勘探增量，尚非独立在产矿山。 属于Keliber一体化项目子矿床/规划矿山，不作为独立新增产能。",
+    "region": "Central Ostrobothnia",
+    "source": {
+      "title": "Sibanye-Stillwater 2025年资源储量披露",
+      "date": "2026-02（2025年底口径）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000162828026008361/ss_edgarx31xdecx2025.htm"
+    },
+    "geo": {
+      "lat": 63.650035,
+      "lon": 23.822003,
+      "precision": "S-K 1300技术报告矿区/设施中心点，ETRS-TM35FIN (EPSG:3067) 转 WGS84",
+      "title": "Keliber S-K 1300 Technical Report Summary §2.1",
+      "date": "2025-04-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+    },
+    "relations": [
+      {
+        "target": "Keliber Päiväneva Concentrator",
+        "type": "原料供应",
+        "note": "一体化项目规划矿石供应；非另计独立产能",
+        "title": "Keliber S-K 1300技术报告",
+        "date": "2025-04-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+      }
+    ]
+  },
+  {
+    "name": "Keliber Päiväneva Concentrator",
+    "company": "Keliber / Sibanye-Stillwater",
+    "country": "芬兰",
+    "kind": "矿端",
+    "feed": "锂辉石原矿",
+    "product": "锂辉石精矿",
+    "status": "重启/爬坡",
+    "capacity": "20万吨/年锂辉石精矿（企业官网估计设计；计入Keliber总览，仅一次）",
+    "resource": "不适用（选矿端）",
+    "actual": "Q3热调试，2026全年产量指引1.5–2万吨（非实际值）",
+    "note": "矿石选矿环节，不是冶炼盐厂。2026年11月Q3披露热调试继续，当前未核实全年产量。浓缩精矿将运输至66km外Kokkola锂盐炼厂。设计来源企业官网 https://www.sibanyestillwater.com/business/europe/keliber/lithium-project/",
+    "region": "Kaustinen – Kronoby",
+    "source": {
+      "title": "Sibanye-Stillwater 2026 Q3 6-K 运营更新",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000162828026070527/form6-kq3.htm"
+    },
+    "geo": {
+      "lat": 63.636777,
+      "lon": 23.83179,
+      "precision": "S-K 1300技术报告矿区/设施中心点，ETRS-TM35FIN (EPSG:3067) 转 WGS84",
+      "title": "Keliber S-K 1300 Technical Report Summary §2.1",
+      "date": "2025-04-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+    },
+    "relations": [
+      {
+        "target": "Keliber Kokkola",
+        "type": "原料供应",
+        "note": "锂辉石精矿将供应Kokkola炼厂；分阶段投产",
+        "title": "Keliber项目官网",
+        "date": "截至核查日",
+        "url": "https://www.sibanyestillwater.com/business/europe/keliber/lithium-project/"
+      }
+    ]
+  },
+  {
+    "name": "Alvarrões / Gonçalo",
+    "company": "Sociedade Mineira Carolinos / Felmica (Grupo Mota)",
+    "country": "葡萄牙",
+    "kind": "矿端",
+    "feed": "锂云母伟晶岩 / 长石 / 石英",
+    "product": "含锂陶瓷原料（非电池级锂盐）",
+    "status": "生产",
+    "capacity": "3万吨/年矿石（2024年扩建环评拟达到的开采量，非锂金属或LCE）",
+    "resource": "未核实2026矿山级储量",
+    "actual": "2026年矿山实际开采量未披露；历史已运营陶瓷级矿山，勿计为电池级锂盐供给",
+    "note": "C-8矿权由Sociedade Mineira Carolinos持有；Felmica为下游陶瓷原料用户。2024环评扩建三个现有采区，目标产量3万吨矿石/年；DGEG有效矿权及2026年12月报道确认仍属商业陶瓷原料链。",
+    "region": "Guarda · Gonçalo / Vela",
+    "source": {
+      "title": "葡萄牙环境署 Alvarrões扩建环评 AIA3702",
+      "date": "2024-07",
+      "url": "https://siaia.apambiente.pt/AIADOC/AIA3702/rnt2024716154930.pdf#page=2"
+    },
+    "geo": {
+      "lat": 40.433333,
+      "lon": -7.339444,
+      "precision": "Mindat矿区参考点（非厂址精确测量）",
+      "title": "Mindat Alvarrões Mine locality map",
+      "date": "无发布日期；核查2026-12-15",
+      "url": "https://www.mindat.org/maps.php?id=246610"
+    },
+    "relations": [
+      {
+        "target": "Felmica",
+        "type": "原料供应",
+        "note": "环评确认矿石为Felmica陶瓷浆料生产供料，不是锂盐厂",
+        "title": "葡萄牙环境署 Alvarrões扩建环评",
+        "date": "2024-07",
+        "url": "https://siaia.apambiente.pt/AIADOC/AIA3702/rnt2024716154930.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "name": "Argemela",
+    "company": "Neomina / Minérios Argemela（原PANNN）",
+    "country": "葡萄牙",
+    "kind": "矿端",
+    "feed": "含锂矿石",
+    "product": "含锂矿产品（拟开发）",
+    "status": "暂停",
+    "capacity": "未核实设计产能",
+    "resource": "未核实项目级技术储量",
+    "actual": "未确认生产",
+    "note": "2024-12-30葡萄牙环境署认定该轮环评文件不符合要求（Desconformidade do EIA）；并非获批或在产，未核实更新许可进展。",
+    "region": "Covilhã / Fundão",
+    "source": {
+      "title": "葡萄牙环境署 Mina da Argemela AIA3774",
+      "date": "2024-12-30",
+      "url": "https://siaia.apambiente.pt/ProcessoAIA/Detalhes/3774"
+    }
+  },
+  {
+    "name": "Cross Lanes",
+    "company": "Cornish Lithium",
+    "country": "英国",
+    "kind": "矿端",
+    "feed": "深层地热卤水 / DLE",
+    "product": "锂盐（试验及规划生产）",
+    "status": "开发",
+    "capacity": "未确认设计产能",
+    "resource": "2023年成功完成勘探钻探；未披露合规资源量",
+    "actual": "无商业锂盐产量",
+    "note": "已获Cornwall Council规划许可；一期拟钻探及测试两口约2000m深的生产级井；2026年11月聘任Marriott Drilling，预计12月开始钻井，尚无开钻实绩确认。",
+    "region": "Chacewater，Cornwall",
+    "source": {
+      "title": "Cornish Lithium：Marriott appointed for Cross Lanes drilling programme",
+      "date": "2026-11-17",
+      "url": "https://cornishlithium.com/news/investors/marriott-appointed-for-cross-lanes-drilling-programme"
+    },
+    "geo": {
+      "lat": 50.243205,
+      "lon": -5.137469,
+      "precision": "规划申请实际项目地块英国国家格网坐标176393,42846转WGS84；非精确井口",
+      "title": "Cross Lanes regulated mining search",
+      "date": "2025-10-13",
+      "url": "https://docs.planning.org.uk/20251028/5/T4FPW6FGHE100/sd2r5r7yese3tcua.pdf#page=1"
+    },
+    "relations": [
+      {
+        "target": "Marriott Drilling",
+        "type": "技术合作",
+        "note": "2026年11月选聘钻探服务商；不涉及股权或包销。",
+        "title": "Cornish Lithium drilling contract",
+        "date": "2026-11-17",
+        "url": "https://cornishlithium.com/news/investors/marriott-appointed-for-cross-lanes-drilling-programme"
+      }
+    ]
+  },
+  {
+    "name": "Baldhu",
+    "company": "Cornish Lithium",
+    "country": "英国",
+    "kind": "矿端",
+    "feed": "深层地热卤水 / 勘探",
+    "product": "锂盐（勘探目标）",
+    "status": "开发",
+    "capacity": "未披露（仅勘探）",
+    "resource": "未披露合规资源量",
+    "actual": "无商业产量",
+    "note": "公司预计2026年9月中开始钻探，2027年3月中完成；未确认实际开钻，保持勘探状态，不计设计产能。",
+    "region": "Baldhu，Cornwall",
+    "source": {
+      "title": "Cornish Lithium Baldhu exploration project",
+      "date": "2026（项目网页未注明更新日）",
+      "url": "https://cornishlithium.com/baldhu"
+    }
+  },
+  {
+    "name": "Imerys British Lithium / St Austell",
+    "company": "Imerys British Lithium",
+    "country": "英国",
+    "kind": "矿端",
+    "feed": "含锂云母花岗岩",
+    "product": "碳酸锂（历史设计）",
+    "status": "暂停",
+    "capacity": "超20,000吨/年碳酸锂（暂停前目标）",
+    "resource": "未核实可采储量",
+    "actual": "无商业锂盐产量",
+    "note": "Imerys 2025年全年业绩披露已将项目转入care and maintenance；2026年2月暂停主动开发，把资源重点转向EMILI；不得作为在建产能。",
+    "region": "St Austell，Cornwall",
+    "source": {
+      "title": "Imerys 2025全年结果演示材料",
+      "date": "2026-02-20",
+      "url": "https://docs.publicnow.com/viewDoc?filename=39735%5CEXT%5CB2CADEAC354414D12930E736F0B95387B171697D_95B45FB9CE5966E84E73B028806803F2D3536187.PDF#page=11"
+    }
+  },
+  {
+    "name": "Project Ludwig / Upper Rhine",
+    "company": "Vulcan Energy",
+    "country": "德国",
+    "kind": "矿端",
+    "feed": "深层地热卤水 / DLE",
+    "product": "电池级碳酸锂",
+    "status": "开发",
+    "capacity": "21,100吨/年碳酸锂（2026 PFS平台期）",
+    "resource": "指示资源1.251 Mt LCE、推断2.230 Mt LCE，155 mg/L Li；未估算储量",
+    "actual": "无商业锂盐产量",
+    "note": "2026年9月完成PFS，拟开发地热与锂一体化；Lionheart成功运营前不会做Ludwig最终投资决策。此项目为第二期，独立于Lionheart。",
+    "region": "Ludwigshafen，Upper Rhine Valley",
+    "source": {
+      "title": "Vulcan Energy PFS发行人公告",
+      "date": "2026-09-02",
+      "url": "https://more-ir.de/en/company/e79792b1-005b-1017-bb2e-cb8405d60f5f/news/positive-preliminary-feasibility-study-pfs-outlines-vulcans-second-german-project-showcasing-repeatable-development-growth-strategy/33a2465c-850d-44a4-b6aa-6e684bc3ea21"
+    },
+    "lce": {
+      "value": 21100,
+      "note": "PFS设计平台值，非实际产量"
+    }
+  },
+  {
+    "name": "Lazio Project (Altamin)",
+    "company": "Altamin / Energia Minerals Italia",
+    "country": "意大利",
+    "kind": "矿端",
+    "feed": "地热卤水 / 机械蒸发闭路浓缩（非传统盐湖蒸发池）",
+    "product": "钾盐、锂及硼（规划联产）",
+    "status": "开发",
+    "capacity": "未披露可核实商业产能",
+    "resource": "暂未核实合规资源量",
+    "actual": "无商业生产",
+    "note": "2026年Q3完成概念研究技术工作，预计2027年Q1前发布概念研究；University of L’Aquila及RINA已完成示范装置设计；不等于项目已投产。",
+    "region": "Lazio，Cesano geothermal field",
+    "source": {
+      "title": "Altamin 2026年9月季度ASX报告",
+      "date": "2026-10-26",
+      "url": "https://financialfilings.com/filings/altamin-limited/interim-quarterly-report/2026/74742473/"
+    }
+  },
+  {
+    "name": "Cesano (Vulcan / Enel)",
+    "company": "Vulcan Energy / Enel Green Power",
+    "country": "意大利",
+    "kind": "矿端",
+    "feed": "地热卤水 / 勘探",
+    "product": "锂盐（勘探目标）",
+    "status": "开发",
+    "capacity": "未披露（仅勘探许可）",
+    "resource": "11.46 km²勘探许可区面积；非资源量",
+    "actual": "无商业生产",
+    "note": "2026 Q3许可证清单列为地热及锂勘探、到期2027年1月；Vulcan Italy与Enel各50%。与Altamin项目分别登记，均在Cesano地热区，不将许可面积或资源重复计总。",
+    "region": "Cesano，Lazio",
+    "source": {
+      "title": "Vulcan Energy 2026Q3 ASX季度报告",
+      "date": "2026-10-29",
+      "url": "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20261030/732_ASX-FTP-6A1352557_en-us_0.PDF#page=23"
+    },
+    "relations": [
+      {
+        "target": "Enel Green Power",
+        "type": "股权",
+        "note": "2026 Q3勘探许可证表披露Vulcan Energy Italy 50%及Enel Green Power 50%。",
+        "title": "Vulcan Energy Q3 2026报告",
+        "date": "2026-10-29",
+        "url": "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20261030/732_ASX-FTP-6A1352557_en-us_0.PDF#page=23"
+      }
+    ]
+  },
+  {
+    "name": "Bassin de Limagne",
+    "company": "2gré / Arverne Group",
+    "country": "法国",
+    "kind": "矿端",
+    "feed": "地热卤水 / 勘探",
+    "product": "锂盐（勘探目标）",
+    "status": "开发",
+    "capacity": "未披露（勘探许可）",
+    "resource": "442.68 km²许可区面积；不是合规矿产资源量",
+    "actual": "无商业生产",
+    "note": "2026年9月3日集团确认获得5年独家锂及相关物质勘探许可证；最低勘探承诺约1195万欧元；尚无商业产能。",
+    "region": "Limagne Basin，Puy-de-Dôme",
+    "source": {
+      "title": "Arverne 集团发行人公告",
+      "date": "2026-09-03",
+      "url": "https://www.eqs-news.com/news/fr-regulatory/arverne-group-arverne-expands-its-asset-portfolio-with-the-award-of-a-new-geothermal-lithium-exploration-permit-in-auvergne/a55daf9a-73e2-413f-93dc-f2e575dc3097_en"
+    }
+  },
+  {
+    "name": "Villasrubias / Canalita",
+    "company": "Technology Minerals Europe SL（TME）",
+    "country": "西班牙",
+    "kind": "矿端",
+    "feed": "含锂、钽、铌、锡的伟晶岩与细晶岩",
+    "product": "尚未商业生产（勘探项目）",
+    "status": "待复核",
+    "capacity": "无已核实设计产能",
+    "resource": "未披露可核实合规资源量",
+    "actual": "无商业产量",
+    "note": "2023钻探；原ETM拟通过勘探支出取得TME最高51%股权，2026-11-20 ASX公告终止earn-in且未取得任何权益；ETM停止后续勘探支出，TME后续工作待核。",
+    "region": "Salamanca · Castilla y León",
+    "source": {
+      "title": "Energy Transition Minerals ASX：终止西班牙非核心锂及地热项目earn-in",
+      "date": "2026-11-20",
+      "url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03164348-6A1356070#page=1"
+    }
+  },
+  {
+    "name": "Swordfish (Aldeadávila / El Payo / Hinojosa)",
+    "company": "Technology Minerals Europe SL（TME）",
+    "country": "西班牙",
+    "kind": "矿端",
+    "feed": "锂、钨、锡等硬岩勘探",
+    "product": "尚无商业产品",
+    "status": "待复核",
+    "capacity": "无已核实设计产能",
+    "resource": "未披露可核实合规资源量",
+    "actual": "无商业产量",
+    "note": "三个勘探许可，整体约126平方公里。2026-11-20 ETM公告终止earn-in，未取得项目权益。由于同一组许可及同一商业安排，合并为一条勘探档案；后续勘探待核。",
+    "region": "Salamanca · Castilla y León",
+    "source": {
+      "title": "Energy Transition Minerals ASX：终止西班牙非核心锂及地热项目earn-in",
+      "date": "2026-11-20",
+      "url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03164348-6A1356070#page=1"
+    }
+  },
+  {
+    "name": "Horní Slavkov tailings",
+    "company": "SANAKA Industry",
+    "country": "捷克",
+    "kind": "矿端",
+    "feed": "历史锡钨矿尾矿（含锂云母）",
+    "product": "含锂精矿（拟分选）",
+    "status": "开发",
+    "capacity": "无已核实商业产能",
+    "resource": "历史地勘登记6,200 t含量Li（捷克地调2022报告，非JORC储量）",
+    "actual": "未核实商业产量",
+    "note": "与Geomet Cínovec地下原生矿不同；Horní Slavkov市政府公布尾矿分选线建设许可、调整与延续文件，2026商业运营未证实。2026-02捷克地调仍认为尾矿回收可能先于原生矿：https://cgs.gov.cz/system/files/2026-02/mineral-commodity-summaries-2025.pdf#page=63 。",
+    "region": "Horní Slavkov · Karlovy Vary",
+    "source": {
+      "title": "Horní Slavkov 市政府锂矿项目建设许可档案",
+      "date": "网页未标发布日期（2026-12-15查阅）",
+      "url": "https://www.hornislavkov.cz/mesto/tezba-lithia/"
+    }
+  },
+  {
+    "name": "Cínovec tailings / Cínovecká deponie",
+    "company": "Cínovecká deponie",
+    "country": "捷克",
+    "kind": "矿端",
+    "feed": "历史锡钨选矿尾矿（含锂云母）",
+    "product": "含锂矿料 / 精矿（拟）",
+    "status": "待复核",
+    "capacity": "无已核实商业产能",
+    "resource": "历史地勘登记2,300 t含量Li（捷克地调2022报告，非JORC储量）",
+    "actual": "2021年曾小规模表采用于实验室及半工业试验；无2026商业产量数据",
+    "note": "该尾矿堆与Geomet Cínovec地下矿为不同对象；2026-02地调报告明确2021年小量采出仅供试验。不可将试验产量当商业供应，后续运营待核。",
+    "region": "Cínovec · Ústí nad Labem",
+    "source": {
+      "title": "捷克地质调查局 2025 Critical Raw Materials Summary（2026发布）",
+      "date": "2026-02",
+      "url": "https://cgs.gov.cz/system/files/2026-02/mineral-commodity-summaries-2025.pdf#page=63"
+    }
+  },
+  {
+    "name": "Polokhivske",
+    "company": "UkrLithiumMining LLC（ULM）",
+    "country": "乌克兰",
+    "kind": "矿端",
+    "feed": "透锂长石（petalite）为主，少量锂辉石",
+    "product": "透锂长石精矿及碳酸锂（规划）",
+    "status": "开发",
+    "capacity": "2026 DFS尚在编制，未确认最终产能",
+    "resource": "公司披露完成JORC资源评估，最新报告数值未公开；不录入未经核实储量",
+    "actual": "无已确认商业产量；2019实验曾制得电池级Li₂CO₃",
+    "note": "2017取得采矿许可；完成PFS及正面EIA。2026-09-09企业确认仍推进DFS/BFS，安全形势影响进度但未全面停工。产品矿物与试验资料：https://ukrlithium.com/project/ 。",
+    "region": "Malovyskivsky · Kirovohrad",
+    "source": {
+      "title": "ULM：Polokhivske最终可研工作进展",
+      "date": "2026-09-09",
+      "url": "https://ukrlithium.com/news/ukrlithiummining-works-on-the-final-feasibility-study-for-the-polokhivske-lithium-project/"
+    }
+  },
+  {
+    "name": "Dobra block",
+    "company": "Dobra Lithium Holdings JV / TechMet / RSL Group",
+    "country": "乌克兰",
+    "kind": "矿端",
+    "feed": "硬岩含锂矿物",
+    "product": "锂精矿、远期氢氧化锂（意向）",
+    "status": "开发",
+    "capacity": "商业产能尚未明确",
+    "resource": "国际资源审计仍待完成，不录入初步估算为储量",
+    "actual": "无已确认商业产量",
+    "note": "2026-01-12公布PSA竞标胜者；01-26政府说明协议仍准备中，承诺勘探及审计1200万美元，若资源落实则采选1.67亿美元；并非商业建设进度。2026-06 KSE手册识别合资股东TechMet及RSL。",
+    "region": "Kirovohrad",
+    "source": {
+      "title": "乌克兰内阁：Dobra锂资源PSA准备中",
+      "date": "2026-01-26",
+      "url": "https://www.kmu.gov.ua/en/news/zahalnyi-obsiah-investytsii-na-pochatkovykh-etapakh-rozrobky-litiievoho-rodovyshcha-dobra-mozhe-stanovyty-700-mln-oleksii-sobolev"
+    },
+    "relations": [
+      {
+        "target": "TechMet",
+        "type": "股权",
+        "note": "KSE 2026-06手册称与RSL Group共同持有Dobra Lithium Holdings JV；未确认比例。",
+        "title": "KSE Ukraine public assets handbook",
+        "date": "2026-06",
+        "url": "https://institute.kse.ua/wp-content/uploads/2026/06/handbook_on_public_assets_in_ukraine_eng_june_2026.pdf#page=84"
+      }
+    ]
+  }
+]

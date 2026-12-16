@@ -1,0 +1,21 @@
+:root{--paper:#f3f6f5;--ink:#102f29}
+body{font-variant-numeric:tabular-nums;background:var(--paper)}
+#sidebar{background:#0d352e}#nav button.active{background:#d0f2de}#nav button{min-height:40px;padding-block:8px}#nav button small{display:none}#nav{gap:19px}.navheading{font-size:12px}.top{min-height:60px}.panel,.news-card,.learn-card{box-shadow:none;border-radius:10px}
+.hd5,.line5{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.hd5 h1{font-size:clamp(24px,2vw,32px);letter-spacing:-.04em;margin:0}.hd5 span,.rank5 p,#d5 p{font-size:14px;color:#576e68}
+.k5,.grid5,.cols5{display:grid;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr));margin:18px 0}
+.k5 button,.rank5,.strip5,.map5{border-radius:12px;border:1px solid #dbe5df;background:white;text-align:left;padding:18px 20px;color:#14372f}
+.k5 button:hover,.rank5 #ranks5 button:hover,.item5:hover{background:#e8f6ef}
+.k5 span{font-size:14px;font-weight:550}.k5 strong{display:block;line-height:1.5;font-size:clamp(26px,2.5vw,40px);letter-spacing:-.04em}.k5 small,.k5 em{font-size:13px;font-style:normal;color:#546b65;font-weight:450;letter-spacing:0}
+.grid5{grid-template-columns:minmax(0,2.15fr) minmax(278px,1fr)}.grid5 h2,#d5 h2{margin:0;font-size:19px;color:inherit}
+.map5{color:#fff;background:radial-gradient(ellipse at 52% 55%,#164c43,#0b312d);border:0;overflow:hidden;display:flex;flex-direction:column}
+.map5 #publicMiniMap{height:clamp(285px,24vw,410px);flex:auto;min-width:0;width:100%}
+.line5 button,#chips5 button,.quick5 button{border:0;background:transparent;color:#11634d;font-size:14px;padding:6px 10px;border-radius:6px;font-weight:550}
+.map5 button,.map5 span{color:#d6ebe3;font-size:13px}.map5 .line5 button{background:#ffffff13;color:white}.line5 button:hover,.quick5 button:hover,#d5 [aria-pressed=true]{background:#dff2e9}.map5 button:hover,#chips5 [aria-pressed=true]{background:#ffffff27;color:white}
+#chips5{display:flex;flex-wrap:wrap;margin-top:8px}#chips5 button{color:#e1f5ed;font-size:13px}#chips5 i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+#ranks5{display:flex;flex-direction:column;justify-content:space-between;flex:1}.rank5{display:flex;flex-direction:column}.rank5 p{margin:9px 0;font-size:13px}#ranks5 button{display:grid;grid-template-columns:5em 1fr 2em;align-items:center;text-align:left;background:none;border:none;font-size:14px;gap:6px;min-height:39px;padding:0;color:inherit}#ranks5 strong{text-align:right}#ranks5 i,#ranks5 b{display:block;height:8px;border-radius:3px;background:#ecf2ef}#ranks5 b{background:#218367}
+.strip5{padding:12px 18px;justify-content:flex-start;margin-bottom:24px}.strip5 button:last-child{margin-left:auto;background:#e7f4ed}.quick5{margin-bottom:15px}
+#d5{border:0;border-radius:16px;width:min(900px,95vw);max-height:88vh;color:var(--ink);padding:24px}#d5::backdrop{background:#092b2590}.cols5{grid-template-columns:repeat(2,minmax(0,1fr))}#d5 select{min-width:0;width:100%}#d5 section{overflow-wrap:anywhere;background:#f4f8f6;padding:16px;border-radius:10px}#d5 h3{margin:20px 0 6px;font-size:16px}#d5 details,.item5{border:0;border-top:1px solid #d5e2db;background:none;width:100%;text-align:left;color:inherit;font-size:14px;padding:12px 0}#d5 summary{cursor:pointer;font-weight:600}#d5 small{display:block;color:#546b65;font-weight:400;font-size:13px;margin:4px 0}
+@media(max-width:1100px){.k5{grid-template-columns:repeat(2,1fr)}.grid5{grid-template-columns:100%}.map5 #publicMiniMap{height:42vw}}
+@media(max-width:750px){#nav{gap:6px}.k5{gap:8px}.k5 button,.map5,.rank5,#d5{padding:12px}.k5 span,.k5 em,.k5 small{font-size:12px}.k5 strong{font-size:22px}.map5 #publicMiniMap{height:53vw}#chips5 button{padding:5px}.hd5 span{font-size:12px}.strip5{gap:4px}#d5 div.cols5:has(section){grid-template-columns:100%}.line5 button{padding:6px}.map5 .line5{gap:3px}}
+.public-home{gap:20px}.public-home .k5,.public-home .grid5,.public-home .strip5{margin:0}.grid5 .map5{min-width:0}.map5 #publicMiniMap{max-width:100%}
+@media(max-width:750px){#nav{scrollbar-width:none}#nav::-webkit-scrollbar{display:none}}

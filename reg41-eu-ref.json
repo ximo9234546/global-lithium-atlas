@@ -1,0 +1,557 @@
+[
+  {
+    "name": "Bitterfeld",
+    "company": "AMG Lithium / AMG Critical Materials",
+    "country": "德国",
+    "kind": "冶炼端",
+    "feed": "工业级氢氧化锂（包括中国代工链）",
+    "product": "电池级氢氧化锂",
+    "status": "重启/爬坡",
+    "capacity": "20,000 t/a LHM，一期设计",
+    "resource": "不适用（独立提纯厂）",
+    "actual": "2026 Q3持续销售尚未完成客户认证的合格规格产品，吨数未披露",
+    "note": "2026-11-05 Q3实际：持续爬坡与客户认证；5,000 t/a碳酸锂转工业级氢氧化锂装置仍在工程设计，不计入已运营产能。设计量依据2026-11企业投资者报告：https://amg-nv.com/wp-content/uploads/Investor-Presentation-November-2026.pdf#page=22",
+    "region": "萨克森-安哈尔特州 Bitterfeld-Wolfen 化工园",
+    "source": {
+      "title": "AMG 2026 Q3业绩公告",
+      "date": "2026-11-05",
+      "url": "https://amg-nv.com/investors/press-release/amg-increases-guidance-following-strong-third-quarter-2026-earnings/?lang=de"
+    },
+    "relations": [
+      {
+        "target": "Zinnwald Lithium",
+        "type": "股权",
+        "note": "AMG于2026-07-27完成收购剩余约71%权益；同属集团，不代表矿到厂已发生实物流。",
+        "title": "AMG 2026 Q2业绩",
+        "date": "2026-07-29",
+        "url": "https://amg-nv.com/investors/press-release/amg-increases-guidance-following-an-exceptional-second-quarter-2026/"
+      }
+    ]
+  },
+  {
+    "name": "Keliber Kokkola",
+    "company": "Sibanye-Stillwater / Keliber / Finnish Minerals Group",
+    "country": "芬兰",
+    "kind": "冶炼端",
+    "feed": "Päiväneva选矿厂锂辉石精矿",
+    "product": "电池级氢氧化锂一水合物",
+    "status": "建设/扩建",
+    "capacity": "15,000 t/a LHM，设计目标",
+    "resource": "不适用（厂端）；避免与矿端资源重复",
+    "actual": "2026 Q3矿山与选厂热调试进行中；冶炼厂商业产量未确认",
+    "note": "炼厂建设于2026年4月完成；11月5日Q3公告强调先稳定矿山与选厂表现再启动炼厂，启动日期有条件，不将矿石库存330kt当锂盐产量。产能及股权参见国有股东企业页：https://www.mineralsgroup.fi/business/keliber.html",
+    "region": "Central Ostrobothnia，Kokkola Industrial Park",
+    "source": {
+      "title": "Sibanye-Stillwater Q3 2026 Form 6-K",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000162828026070527/form6-kq3.htm"
+    },
+    "geo": {
+      "lat": 63.852688,
+      "lon": 23.052962,
+      "precision": "S-K 1300技术报告矿区/设施中心点，ETRS-TM35FIN (EPSG:3067) 转 WGS84",
+      "title": "Keliber S-K 1300 Technical Report Summary §2.1",
+      "date": "2025-04-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm"
+    },
+    "relations": [
+      {
+        "target": "Finnish Minerals Group",
+        "type": "股权",
+        "note": "持有Keliber 20%，Sibanye-Stillwater为控股股东；非直接项目产量份额。",
+        "title": "Finnish Minerals Group项目页",
+        "date": "2026（网页未列日）",
+        "url": "https://www.mineralsgroup.fi/business/keliber.html"
+      }
+    ]
+  },
+  {
+    "name": "Lionheart",
+    "company": "Vulcan Energy Resources",
+    "country": "德国",
+    "kind": "冶炼端",
+    "feed": "Landau 地热卤水项目产出的氯化锂（规划原料）",
+    "product": "电池级氢氧化锂一水合物",
+    "status": "建设/扩建",
+    "capacity": "24,000 t/a LHM，一期设计；70,000 t/a为两期许可上限非当前产能",
+    "resource": "不适用（炼厂）；地热卤水另见上游资产",
+    "actual": "截至2026-12-11商业锂盐产量尚未确认",
+    "note": "2026-12-11公司报告法兰克福厂基础施工里程碑；一期规划2028年下半年首产，不是2026年供应。上游Landau与此处是不同物理设施，产能不可重复相加。",
+    "region": "Frankfurt am Main, Industriepark Höchst, Schwanheim",
+    "source": {
+      "title": "Vulcan Frankfurt-Höchst施工进度公告",
+      "date": "2026-12-11",
+      "url": "https://v-er.eu/de/news-media/vulcan-energy-erreicht-wichtigen-baumeilenstein-an-der-lithiumanlage-in-frankfurt-hoechst-frueher-als-geplant"
+    },
+    "geo": {
+      "lat": 50.088546,
+      "lon": 8.541135,
+      "precision": "政府许可实际拟建地块，GK3转WGS84（GDAL）",
+      "title": "Darmstadt政府许可，Central Lithium Plant，G660",
+      "date": "2025-09-09",
+      "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-11/11_4_final_250901.pdf#page=1"
+    },
+    "relations": [
+      {
+        "target": "Vulcan Landau",
+        "type": "原料供应",
+        "note": "计划Landau提锂设施产LiCl送Höchst转化厂；尚未发生商业供货。",
+        "title": "Vulcan 2026-12-11建设公告",
+        "date": "2026-12-11",
+        "url": "https://company-announcements.afr.com/asx/vul/c6d2bd22-f4df-11f1-9708-16eadd4e4fcd.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "name": "Rock Tech Guben Converter",
+    "company": "Rock Tech Lithium",
+    "country": "德国",
+    "kind": "冶炼端",
+    "feed": "锂辉石精矿（规划）",
+    "product": "电池级氢氧化锂",
+    "status": "开发",
+    "capacity": "24,000 t/a，规划设计",
+    "resource": "不适用（厂端）",
+    "actual": "商业产量未披露；未确认商业投产",
+    "note": "2026-12-03公司公告为规划厂址土壤试验/基础研究项目，并非满规模商业设施建设。政府环评给出实际厂址Forster Straße 85与设计量：https://www.uvp-verbund.de/documents-ige-ng/igc_bb/A2539104-73AF-4CC6-8CBA-294A1EB9539D/14.%20UVP.pdf#page=25；早期投产预测过期。",
+    "region": "Brandenburg, Guben Industriegebiet Süd II",
+    "source": {
+      "title": "Rock Tech 2026-12技术研究公告",
+      "date": "2026-12-03",
+      "url": "https://rocktechlithium.com/wp-content/uploads/2026/12/20261203_MInfoEN_LeVoresT.pdf#page=1"
+    }
+  },
+  {
+    "name": "CORALI Lauterbourg",
+    "company": "Viridian Lithium",
+    "country": "法国",
+    "kind": "冶炼端",
+    "feed": "碳酸锂（曾规划）",
+    "product": "电池级氢氧化锂",
+    "status": "暂停",
+    "capacity": "25,000 t/a，历史一期规划，非有效运营产能",
+    "resource": "不适用（厂端）",
+    "actual": "未投产；2026年无已确认商业产量",
+    "note": "企业于2026-03-09进入法国司法清算；不能把早期计划投产日期当实际。2023年港口官方规划地址与原定产能：https://www.strasbourg.port.fr/actualites/viridian-simplante-sur-lespace-portuaire-de-lauterbourg/；无复产证据。",
+    "region": "Grand Est, Port de Lauterbourg",
+    "source": {
+      "title": "法国BODACC清算公告A/20260051/2613（企业登记转载）",
+      "date": "2026-03-15",
+      "url": "https://www.pappers.fr/entreprise/viridian-lithium-905026795"
+    }
+  },
+  {
+    "name": "Green Lithium Teesport",
+    "company": "Green Lithium Refining",
+    "country": "英国",
+    "kind": "冶炼端",
+    "feed": "锂精矿或含锂原料（规划商营转化）",
+    "product": "氢氧化锂、碳酸锂（待最终设计）",
+    "status": "开发",
+    "capacity": "50,000 t/a，企业最新商业厂规划；非已建产能",
+    "resource": "不适用（厂端）",
+    "actual": "企业披露已有试验能力及样品，不等同商业产量",
+    "note": "截至2026年公司仍列出试验、示范、商业厂三个阶段。2023规划申请明确PD Ports Teesport项目场地；原早期许可预测不应视为2026年投产。",
+    "region": "North East England, Kinkerdale Road, Teesport",
+    "source": {
+      "title": "Green Lithium企业现行阶段规划",
+      "date": "网页未列日",
+      "url": "https://greenlithium.co.uk/about"
+    },
+    "geo": {
+      "lat": 54.603347,
+      "lon": -1.141613,
+      "precision": "规划文件项目中心（OSGB36转WGS84，GDAL）",
+      "title": "Green Lithium Teesport planning consultation，场地坐标455549/523469",
+      "date": "2023",
+      "url": "https://northeastfc.uk/Teesworks/Planning/R-2023-0291-ESM/R-2023-0291-ESM-SOL_23_P016_GLR%20Statement%20of%20Community%20Engagement.pdf#page=5"
+    }
+  },
+  {
+    "name": "Tees Valley Lithium Billingham",
+    "company": "Tees Valley Lithium / Alkemy Capital Investments",
+    "country": "英国",
+    "kind": "冶炼端",
+    "feed": "多样化高价值含锂原料（规划；Wogen原料供应）",
+    "product": "电池级氢氧化锂",
+    "status": "开发",
+    "capacity": "25,000 t/a，一期规划；后续100,000+ t/a为远期目标",
+    "resource": "不适用（厂端）",
+    "actual": "截至2026-11-19仍为规划，未确认商业产量",
+    "note": "2026年已转至Billingham化工园，非旧Wilton场址；9月政府原则同意最高£18.3m资助，尚待最终审批。企业2026-11-19将Glencore约束性包销扩大至一期最多100%。",
+    "region": "Teesside，Billingham chemical cluster",
+    "source": {
+      "title": "TVL扩展Glencore包销2026-11公告",
+      "date": "2026-11-19",
+      "url": "https://www.teesvalleylithium.co.uk/news-and-updates/glencore-expands-offtake-to-100-of-tvl-production"
+    },
+    "relations": [
+      {
+        "target": "Glencore",
+        "type": "包销",
+        "note": "有约束力，最多25,000 t/a、相当一期规划产能100%；商业投产起八年，另可延两年；非已交付数量。",
+        "title": "TVL Glencore包销扩展",
+        "date": "2026-11-19",
+        "url": "https://www.teesvalleylithium.co.uk/news-and-updates/glencore-expands-offtake-to-100-of-tvl-production"
+      },
+      {
+        "target": "Veolia",
+        "type": "技术合作",
+        "note": "采用Veolia验证的工艺技术。",
+        "title": "TVL 2026年9月项目说明",
+        "date": "2026-09-17",
+        "url": "https://www.teesvalleylithium.co.uk/"
+      },
+      {
+        "target": "Wogen",
+        "type": "原料供应",
+        "note": "企业披露已签原料协议；吨数与已实际交付未核实。",
+        "title": "TVL 2026年9月项目说明",
+        "date": "2026-09-17",
+        "url": "https://www.teesvalleylithium.co.uk/"
+      }
+    ]
+  },
+  {
+    "name": "Lift One Estarreja",
+    "company": "Lifthium Energy / Grupo José de Mello",
+    "country": "葡萄牙",
+    "kind": "冶炼端",
+    "feed": "含锂原料（曾规划电解转化）",
+    "product": "电池级氢氧化锂",
+    "status": "暂停",
+    "capacity": "28,000 t/a，历史规划（二级资料），非现有产能",
+    "resource": "不适用（厂端）",
+    "actual": "截至2026-07公司放弃工业厂投资，无商业产量",
+    "note": "投资方2026-07-31公开说明不再推进Estarreja工业投资，原先获原则支持不能当未来供应；历史设计量见2026-12报道：https://sabemos.studio/site/litio-minas。欧盟2025项目描述：https://euagenda.eu/publications/download/628415#page=1。",
+    "region": "Aveiro, Estarreja",
+    "source": {
+      "title": "Jornal de Negócios，引用Grupo Mello管理层",
+      "date": "2026-07-31",
+      "url": "https://www.jornaldenegocios.pt/empresas/industria/amp/grupo-mello-desiste-de-projeto-de-litio-de-quase-500-milhoes"
+    }
+  },
+  {
+    "name": "EMILI La Loue Conversion Plant",
+    "company": "Imerys Lithium France",
+    "country": "法国",
+    "kind": "冶炼端",
+    "feed": "Beauvoir锂云母精矿（规划）",
+    "product": "氢氧化锂",
+    "status": "开发",
+    "capacity": "34,000 t/a，综合项目设计（非实际产量）",
+    "resource": "不适用（厂端）",
+    "actual": "截至2026-11-02商业产量未确认",
+    "note": "政府2026-11-02更新矿业特许权及选矿/转化试验工厂环评记录；工业厂位于La Loue、Saint-Victor，与Beauvoir矿相隔。设计及场地依据Imerys：https://emili.imerys.com/sites/default/files/2025-06/EML-DFS-C0400-SG-REP-001_02_EMILI_SIA_TDR_VF.pdf#page=8；矿区和转化厂设计产量勿重复加总。",
+    "region": "Allier, Saint-Victor, ZAC de La Loue",
+    "source": {
+      "title": "Allier地方政府EMILI项目审批案",
+      "date": "2026-11-02",
+      "url": "https://www.allier.gouv.fr/layout/set/print/Publications/Enquetes-et-consultations-publiques/Projet-EMILI/Achevees/Echassieres-et-Saint-Victor-Groupe-IMERYS-Projet-EMILI"
+    }
+  },
+  {
+    "name": "Albemarle Langelsheim",
+    "company": "Albemarle Germany GmbH",
+    "country": "德国",
+    "kind": "冶炼端",
+    "feed": "锂盐等含锂化学原料；具体吨数未披露",
+    "product": "氯化锂、丁基锂及其他锂化合物",
+    "status": "生产",
+    "capacity": "氯化锂装置设计产能未披露",
+    "resource": "不适用（厂端）",
+    "actual": "2026年厂级产量未披露；2025实际为运行生产设施",
+    "note": "2026年发布的2025年年报列示Langelsheim拥有的化工生产资产；不属于电池级LiOH主厂，不将特殊化学品产能纳入常规锂盐产能总量。",
+    "region": "Lower Saxony, Innerstetal 2, Langelsheim",
+    "source": {
+      "title": "Albemarle 2025年度报告（2026刊）生产资产表",
+      "date": "2026（报告年份2025）",
+      "url": "https://www.sec.gov/Archives/edgar/data/915913/000091591326000053/albemarlecorp_10kx2026xars.pdf#page=34"
+    },
+    "geo": {
+      "lat": 51.92906,
+      "lon": 10.32262,
+      "precision": "化工生产场址（EU E-PRTR设施数据转载）",
+      "title": "E-PRTR Albemarle Germany facility",
+      "date": "数据截至2024（网页未列日）",
+      "url": "https://www.citiumtech.com/resources/eprtr/facilities/albemarle-germany-gmbh-f5c0de73"
+    }
+  },
+  {
+    "name": "LevertonHELM Viables",
+    "company": "LevertonHELM / HELM AG",
+    "country": "英国",
+    "kind": "冶炼端",
+    "feed": "工业级碳酸锂",
+    "product": "氯化锂溶液",
+    "status": "生产",
+    "capacity": "10,000 t/a 氯化锂溶液（2025开业装置）；不可当成干基LiCl",
+    "resource": "不适用（厂端）",
+    "actual": "2026年实际吨数未披露，2025-04已宣布开放新厂",
+    "note": "2025-04企业称氯化锂溶液产能从3,000提高到10,000 t/a；英国Environment Agency实际项目地址为Jays Close，Viables Industrial Estate，监管文件：https://assets.publishing.service.gov.uk/media/65731bd2049516000d49bed7/Decision_Document_GP3023PH.pdf#page=1。未披露浓度，不做LCE折算。",
+    "region": "Hampshire, Basingstoke, Jays Close Viables",
+    "source": {
+      "title": "HELM AG 氯化锂溶液厂开业公告",
+      "date": "2025-04-16",
+      "url": "https://www.helmag.com/en/news-media/news-media/detail/levertonhelm-celebrates-opening-of-lithium-chloride-solution-plant"
+    },
+    "relations": [
+      {
+        "target": "HELM AG",
+        "type": "股权",
+        "note": "LevertonHELM为2022年1月Leverton Lithium与HELM联合创立的合资企业；比例未披露。",
+        "title": "HELM企业新厂公告",
+        "date": "2025-04-16",
+        "url": "https://www.helmag.com/en/news-media/news-media/detail/levertonhelm-celebrates-opening-of-lithium-chloride-solution-plant"
+      }
+    ],
+    "geo": {
+      "lat": 51.247201,
+      "lon": -1.092482,
+      "precision": "实际政府许可装置点，英国国家格网转WGS84（GDAL）",
+      "title": "UK Environment Agency EPR/GP3023PH，国家格网SU 63439 50172",
+      "date": "2023",
+      "url": "https://assets.publishing.service.gov.uk/media/65731bc258fa300013b14155/Permit_GP3023PH.pdf#page=2"
+    }
+  },
+  {
+    "name": "Cínovec Prunéřov LCP",
+    "company": "Geomet / European Metals Holdings / ČEZ",
+    "country": "捷克",
+    "kind": "冶炼端",
+    "feed": "Cínovec锂云母矿经选矿的含锂精矿（规划）",
+    "product": "电池级碳酸锂",
+    "status": "开发",
+    "capacity": "37,500 t/a碳酸锂，2026公开DFS摘要计划产量",
+    "resource": "不适用（厂端），上游储量另见Cínovec矿端",
+    "actual": "2026年商业产量未确认",
+    "note": "拟建于旧Prunéřov I火电厂，与Cínovec地下矿约60km物理分离；2026-06-24公告正在优化化工流程以降低药剂和耗电。设计量与位置依据DFS摘要：https://www.ceskelithium.cz/file/edee/2026/05/dfs_summary_en.pdf#page=4；矿端一体化规划和工厂不得重复加总。",
+    "region": "Ústí nad Labem Region, Prunéřov I",
+    "source": {
+      "title": "European Metals 2026 LCP设计优化（FCA监管披露）",
+      "date": "2026-06-24",
+      "url": "https://data.fca.org.uk/artefacts/NSM/RNS/59bf19a9-4d6f-4879-827b-8416989c1eaa.html"
+    }
+  },
+  {
+    "name": "Romano / Montalegre Lithium Refinery",
+    "company": "Lusorecursos Portugal Lithium",
+    "country": "葡萄牙",
+    "kind": "冶炼端",
+    "feed": "Romano矿山含锂伟晶岩（规划）",
+    "product": "氢氧化锂一水合物 LiOH·H₂O（规划）",
+    "status": "开发",
+    "capacity": "约2万吨/年LHM（历史环评方案设计，非实际产能）",
+    "resource": "不适用（冶炼端）",
+    "actual": "未确认建设完成及商业产量",
+    "note": "Romano矿、选及炼厂一体化规划；2023有条件环境批准，2026未核实投产。2万吨设计取自葡萄牙环境署早期环评估计，不能当作2026投产或已批准最终产能。",
+    "region": "Montalegre · Vila Real",
+    "source": {
+      "title": "葡萄牙环境署 Romano环评报告（20kt LHM设计段）",
+      "date": "2021-08",
+      "url": "https://siaia.apambiente.pt/AIADOC/AIA3389/rs_eia_romano_montalegre202182315205.pdf#page=155"
+    },
+    "relations": [
+      {
+        "target": "Romano / Montalegre",
+        "type": "原料供应",
+        "note": "矿山与化学加工一体化规划；未投产",
+        "title": "葡萄牙环境署 Romano 环评决定",
+        "date": "2023-09-07",
+        "url": "https://siaia.apambiente.pt/ProcessoAIA/Detalhes/3442"
+      }
+    ]
+  },
+  {
+    "name": "Aurora Setúbal",
+    "company": "Galp / Northvolt（原合资）",
+    "country": "葡萄牙",
+    "kind": "冶炼端",
+    "feed": "含锂精矿（原规划）",
+    "product": "电池级氢氧化锂（原规划）",
+    "status": "暂停",
+    "capacity": "2.8–3.5万吨/年氢氧化锂（取消前设计；有效产能0）",
+    "resource": "不适用（冶炼端）",
+    "actual": "无商业产量；2024-11-26确认取消建设",
+    "note": "原合资50/50；Northvolt于2024年初退出投资，Galp未寻得替代伙伴，2024-11-26决定不再建设。原设计见Galp项目公告 https://www.galp.com/corp/Portals/0/Comunicados_Media/2022/Abril2022/Galp_PR_13042022_Galp_and_Northvolt_select_Setuuba_to_build_advanced_lithium_conversion_unit.pdf#page=1；不得列入未来供应。",
+    "region": "Setúbal · Sapec Bay Industrial Park（原拟选址）",
+    "source": {
+      "title": "Galp公告：停止Aurora项目",
+      "date": "2024-11-26",
+      "url": "https://www.galp.com/corp/en/investors/publications-and-announcements/investor-announcements/investor-announcement/id/1566/galp-decides-not-to-move-forward-with-aurora-project"
+    }
+  },
+  {
+    "name": "Trelavour Processing Main Site",
+    "company": "Cornish Lithium",
+    "country": "英国",
+    "kind": "冶炼端",
+    "feed": "Trelavour含锂云母矿石/精矿（联产规划）",
+    "product": "电池级氢氧化锂（示范）",
+    "status": "开发",
+    "capacity": "10,000吨/年为Trelavour一体化项目商产目标，不能与矿端重复相加",
+    "resource": "不适用（加工设施）",
+    "actual": "示范厂2026年仍在运行，据公司访谈德国及韩国制造商确认电池级品质；未披露商业生产吨数",
+    "note": "项目公司2026年继续运行湿法示范厂，并准备商业项目审批申请；示范品非商业运营量。",
+    "region": "Trelavour Processing Main Site，Cornwall",
+    "source": {
+      "title": "Cornish Lithium 官网项目进展；2026年11月2日S&P企业访谈确认",
+      "date": "2026-11-02",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110226-interview-cornish-lithium-prepares-for-end-of-decade-startups-unfazed-by-sodium-ion-threat"
+    },
+    "relations": [
+      {
+        "target": "Trelavour",
+        "type": "原料供应",
+        "note": "矿冶一体化规划；商业供货尚未确认。",
+        "title": "Cornish Lithium 项目官网",
+        "date": "2026（项目网页）",
+        "url": "https://cornishlithium.com/trelavour-lithium-project"
+      }
+    ]
+  },
+  {
+    "name": "United Downs Commercial DLE Plant",
+    "company": "Geothermal Engineering Ltd (GEL)",
+    "country": "英国",
+    "kind": "冶炼端",
+    "feed": "United Downs 地热井卤水/DLE",
+    "product": "技术级碳酸锂（规划）",
+    "status": "开发",
+    "capacity": "约2,000吨/年（2029目标，非当前产能）",
+    "resource": "不适用（与United Downs井场一体化）",
+    "actual": "相邻示范厂2026已产技术级样品；商业厂尚未确认开工或商业生产",
+    "note": "2026-11商业设施递交规划申请，独立于在运示范厂，后续商业厂产能与上游数字不得重复相加。",
+    "region": "United Downs Industrial Estate，Cornwall",
+    "source": {
+      "title": "GEL: Building Cornwall’s first Direct Lithium Extraction Plant",
+      "date": "2026-11-29",
+      "url": "https://gel.energy/building-cornwalls-first-direct-lithium-extraction-plant/"
+    },
+    "relations": [
+      {
+        "target": "United Downs / GEL",
+        "type": "原料供应",
+        "note": "相邻拟建DLE设施计划使用现有地热井卤水，不代表已商业发运。",
+        "title": "GEL 官网商业设施公告",
+        "date": "2026-11-29",
+        "url": "https://gel.energy/building-cornwalls-first-direct-lithium-extraction-plant/"
+      }
+    ]
+  },
+  {
+    "name": "Livista Le Havre (Ouest A29)",
+    "company": "Livista Energy Europe / Livista Energy France",
+    "country": "法国",
+    "kind": "冶炼端",
+    "feed": "初级锂原料及回收锂中间品",
+    "product": "电池级锂盐（产品组合仍待确认）",
+    "status": "开发",
+    "capacity": "40,000 t/a 一期历史规划；非2026实际产能",
+    "resource": "不适用（独立转换项目）",
+    "actual": "未确认投产",
+    "note": "HAROPA PORT于2024-11-07签署40年港区土地临时占用协议；港区2024-11-08公布一期4万吨/年、原定2028启用：https://www.haropaport.com/en/node/5463 。2026-06-01港方确认合同未被解除，但管理层变动与项目推进存在不确定性。未核实FID、开工或投产，不与德国Emden备选重复计量。",
+    "region": "Le Havre 港区 · Rogerville / Oudalle",
+    "source": {
+      "title": "Le Journal des Entreprises：HAROPA港方确认项目仍有效",
+      "date": "2026-06-01",
+      "url": "https://www.lejournaldesentreprises.com/article/haropa-port-confirme-la-poursuite-des-projets-qair-livista-et-air-products-en-depit-dimprevus-chez-2143791"
+    }
+  },
+  {
+    "name": "Livista Emden（备选址）",
+    "company": "Livista Energy Europe",
+    "country": "德国",
+    "kind": "冶炼端",
+    "feed": "锂原料 / 中间品",
+    "product": "电池级锂盐（历史意向）",
+    "status": "待复核",
+    "capacity": "未确认独立建设产能；不与Le Havre叠加",
+    "resource": "不适用",
+    "actual": "未确认开工或商业产量",
+    "note": "Emden市议会2025-08-26会议纪要：企业当时优先考虑法国Le Havre，德国Emden仅为继续磋商的备选址。未发现截至2026-12-15可确认独立落地的新公告，不作为运营或确定规划产能。",
+    "region": "Emden 港区 · Niedersachsen",
+    "source": {
+      "title": "Emden 市议会经济、港口等委员会会议纪要第15次",
+      "date": "2025-08-26",
+      "url": "https://gremieninfo.emden.de/bi/getfile.asp?id=223324&type=do#page=6"
+    }
+  },
+  {
+    "name": "Rock Tech Romania（历史寻址）",
+    "company": "Rock Tech Lithium",
+    "country": "罗马尼亚",
+    "kind": "冶炼端",
+    "feed": "锂辉石等含锂矿物",
+    "product": "氢氧化锂（历史构想）",
+    "status": "待复核",
+    "capacity": "24,000 t/a LiOH（2022年非约束MOU历史构想）",
+    "resource": "不适用",
+    "actual": "未核实选址、FID或商业产量",
+    "note": "2022-03-08与罗马尼亚政府签署非约束性MOU，尚处寻址阶段：https://rocktechlithium.com/wp-content/uploads/2024/06/2022-03-08-Rock-Tech-Signs-MOU-with-Romania.pdf 。2026 Q2 MD&A仅将Guben列为拟建第一座转换厂、加拿大Ontario列为第二座；不将罗马尼亚意向视为已筹建/投产，也不在产能合计中叠加。",
+    "region": "未确定项目厂址",
+    "source": {
+      "title": "Rock Tech Lithium 2026 Q2 MD&A",
+      "date": "2026-08-31",
+      "url": "https://rocktechlithium.com/wp-content/uploads/2026/09/Rock-Tech-MDA-Q2-2026-FINAL-for-SEDAR.pdf#page=2"
+    }
+  },
+  {
+    "name": "Las Navas conversion plant",
+    "company": "Lithium Iberia",
+    "country": "西班牙",
+    "kind": "冶炼端",
+    "feed": "Las Navas 自有矿石",
+    "product": "电池级氢氧化锂",
+    "status": "开发",
+    "capacity": "30,000 t/a LiOH（公司项目方案历史设计；未投产）",
+    "resource": "不适用（与Las Navas矿端一体化）",
+    "actual": "未确认商业产量",
+    "note": "矿端计划120万吨/年矿石；同一一体化项目的转换产能，与Las Navas矿端所列3万吨LiOH完全同一口径，不叠加。2026-12 PwC西班牙矿业报告仍列项目；未确认建设里程碑。",
+    "region": "Cañaveral · Cáceres",
+    "source": {
+      "title": "Lithium Iberia 项目与工程阶段",
+      "date": "网页未标注发布日期（2026-12-15查阅）",
+      "url": "https://lithiumiberia.com/en/the-project/"
+    },
+    "relations": [
+      {
+        "target": "Las Navas",
+        "type": "原料供应",
+        "note": "矿石将供规划一体化转换厂；尚未有实际物流，不叠加产能。",
+        "title": "Lithium Iberia 项目介绍",
+        "date": "2026-12-15查阅",
+        "url": "https://lithiumiberia.com/en/the-project/"
+      }
+    ]
+  },
+  {
+    "name": "Zinnwald Liebenau conversion plant",
+    "company": "Zinnwald Lithium / AMG Lithium",
+    "country": "德国",
+    "kind": "冶炼端",
+    "feed": "Zinnwald自有含锂云母原矿 / 精矿",
+    "product": "电池级氢氧化锂一水合物（LHM）",
+    "status": "开发",
+    "capacity": "18,000 t/a LHM一期；35,100 t/a 峰值（2025 PFS设计）",
+    "resource": "不适用；同一Zinnwald矿冶一体化项目",
+    "actual": "未确认商业产量",
+    "note": "厂址位于Liebenau附近，规划选矿、火法和湿法联合厂设施。2026-10-09 Zinnwald矿冶一体化获欧盟CRMA战略项目资格；不是建设许可或FID。与Zinnwald矿端同一产品产能不重复统计。PFS厂址和设施：https://minedocs.com/28/Zinnwald-PFS-03312025.pdf#page=22 。",
+    "region": "Liebenau · Altenberg · Saxony",
+    "source": {
+      "title": "Zinnwald 2025年业绩公告（2026发布）",
+      "date": "2026-03-30",
+      "url": "https://www.lse.co.uk/rns/final-results-sw8k6cqo9a2gpnk.html"
+    },
+    "relations": [
+      {
+        "target": "Zinnwald",
+        "type": "原料供应",
+        "note": "一体化矿山拟供矿；不代表现有实际贸易。",
+        "title": "Zinnwald 2025年业绩公告",
+        "date": "2026-03-30",
+        "url": "https://www.lse.co.uk/rns/final-results-sw8k6cqo9a2gpnk.html"
+      }
+    ]
+  }
+]

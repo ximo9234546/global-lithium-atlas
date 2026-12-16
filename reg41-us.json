@@ -1,0 +1,512 @@
+[
+  {
+    "name": "Thacker Pass",
+    "company": "Lithium Americas / GM",
+    "country": "美国",
+    "kind": "矿端",
+    "feed": "沉积型锂黏土",
+    "product": "电池级碳酸锂",
+    "status": "建设/扩建",
+    "capacity": "一期 40,000 吨/年（名义设计）",
+    "resource": "2025-01 技术报告 M&I 44.5 Mt LCE，P&P 14.3 Mt LCE",
+    "actual": "尚无商业产量；不将试验样品视为商品产量",
+    "note": "2026-11-11 更新：一期目标 2027 年底机械完工、2028 年爬坡；远期五期 160,000 吨/年不计在一期供应。资源来源：https://lithiumamericas.com/news/news-details/2025/Lithium-Americas-Increases-Mineral-Resource-and-Reserve-for-Thacker-Pass/default.aspx",
+    "region": "内华达州 Humboldt County",
+    "source": {
+      "title": "Lithium Americas 项目更新（SEC 附件）",
+      "date": "2026-11-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1966983/000119312526461851/d109046dex991.htm"
+    },
+    "relations": [
+      {
+        "target": "General Motors",
+        "type": "股权",
+        "note": "截至 2026-09-30 项目 JV：LAC 62%，GM 38%；DOE 另持 5%经济权益认股权（尚非已行权股权）",
+        "title": "LAC 2026Q3 10-Q",
+        "date": "2026-11",
+        "url": "https://www.sec.gov/Archives/edgar/data/1966983/000119312526456750/lac-20260930.htm"
+      }
+    ],
+    "lce": {
+      "value": 40000,
+      "note": "一期设计碳酸锂实物吨=LCE 名义口径，非实际产量"
+    }
+  },
+  {
+    "name": "South West Arkansas",
+    "company": "Standard Lithium / Equinor（Smackover Lithium）",
+    "country": "美国",
+    "kind": "矿端",
+    "feed": "地下深层油田卤水 · DLE",
+    "product": "电池级碳酸锂",
+    "status": "开发",
+    "capacity": "一期 22,500 吨/年（DFS）",
+    "resource": "2025 DFS M&I 1,177,000 t LCE；探明储量 447,000 t LCE",
+    "actual": "尚无商业产量；不将试验样品视为商品产量",
+    "note": "2026Q3 仍处融资/签订包销及 FID 准备；官网预计 2027Q1 FID，建设 2–3 年；2025 DFS 数据为历史设计估算，非 2026 实产。DFS：https://www.standardlithium.com/news/smackover-lithium-files-definitive-feasibility-study-for-its-south-west-arkansas-project-north-americas-highest-grade-reported-lithium-brine-reserve",
+    "region": "阿肯色州 Lafayette / Columbia",
+    "source": {
+      "title": "2026Q3 Standard Lithium 业绩",
+      "date": "2026-11-12",
+      "url": "https://www.standardlithium.com/news/press-releases/standard-lithium-reports-third-quarter-2026-results"
+    },
+    "geo": {
+      "lat": 33.2843,
+      "lon": -93.5135,
+      "precision": "2025 DFS 矿权中心，非厂址",
+      "title": "SWA NI 43-101 DFS",
+      "date": "2025-10-14",
+      "url": "https://www.standardlithium.com/_resources/reports/South-West-Arkansas-NI-43-101-DFS.pdf?v=051604%3Fv%3D1761065229#page=46"
+    },
+    "relations": [
+      {
+        "target": "Equinor",
+        "type": "股权",
+        "note": "Standard Lithium 55%、Equinor 45% JV",
+        "title": "SWA 项目官网",
+        "date": "网页未列发布日期",
+        "url": "https://www.standardlithium.com/projects/smackover/south-west-arkansas/"
+      },
+      {
+        "target": "LG Energy Solution",
+        "type": "包销",
+        "note": "2026Q3 报告披露约束性包销，未在此转录数量",
+        "title": "Standard Lithium Q3",
+        "date": "2026-11-12",
+        "url": "https://www.standardlithium.com/news/press-releases/standard-lithium-reports-third-quarter-2026-results"
+      },
+      {
+        "target": "Trafigura",
+        "type": "包销",
+        "note": "2026Q3 报告披露约束性包销",
+        "title": "Standard Lithium Q3",
+        "date": "2026-11-12",
+        "url": "https://www.standardlithium.com/news/press-releases/standard-lithium-reports-third-quarter-2026-results"
+      }
+    ],
+    "lce": {
+      "value": 22500,
+      "note": "一期 DFS 名义碳酸锂吨，非实际"
+    }
+  },
+  {
+    "name": "Silver Peak",
+    "company": "Albemarle",
+    "country": "美国",
+    "kind": "矿端",
+    "feed": "盐湖卤水",
+    "product": "碳酸锂",
+    "status": "生产",
+    "capacity": "未披露/待核",
+    "resource": "未披露/待核",
+    "actual": "在产；2026 年项目级实际吨数未核得",
+    "note": "BLM 2026-02-27 批准扩建；审批并非扩建投产。在产盐湖卤水矿位于 Clayton Valley。",
+    "region": "内华达州 Esmeralda County",
+    "source": {
+      "title": "BLM 批准 Silver Peak 扩建",
+      "date": "2026-02-27",
+      "url": "https://edit.blm.gov/press-release/blm-approves-silver-peak-lithium-mine-expansion"
+    }
+  },
+  {
+    "name": "Rhyolite Ridge",
+    "company": "Ioneer",
+    "country": "美国",
+    "kind": "矿端",
+    "feed": "沉积型锂硼矿",
+    "product": "碳酸锂；硼酸副产品",
+    "status": "开发",
+    "capacity": "2025 DFS 前25年平均 24,500 吨 LCE/年（预测）",
+    "resource": "未披露/待核",
+    "actual": "尚无商业产量；不将试验样品视为商品产量",
+    "note": "2026Q3 100%持有，持续工程及战略合作方流程；未作正式投产。2025 DFS 设计：https://www.ioneer.com/investors/dfs-summary-2025-update/",
+    "region": "内华达州 Esmeralda County",
+    "source": {
+      "title": "Ioneer 2026Q3 活动报告（SEC）",
+      "date": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896084/000114036126040815/ef20084223_ex99-1.htm"
+    },
+    "geo": {
+      "lat": 37.82,
+      "lon": -117.86,
+      "precision": "技术报告南盆地概略坐标",
+      "title": "S-K 1300 TRS",
+      "date": "2025",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896084/000114036125038934/ef20050367_ex15-3.htm"
+    }
+  },
+  {
+    "name": "Angel Island（Clayton Valley）",
+    "company": "Century Lithium",
+    "country": "美国",
+    "kind": "矿端",
+    "feed": "沉积型锂黏土",
+    "product": "碳酸锂",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "未披露/待核",
+    "actual": "尚无商业产量；不将试验样品视为商品产量",
+    "note": "2026-01-03 生效的更新可研，3月9日正式披露；100%持有，仍处许可及融资准备，样品测试非商业销量。",
+    "region": "内华达州 Clayton Valley",
+    "source": {
+      "title": "Century Lithium 发布 NI 43-101 可研",
+      "date": "2026-03-09",
+      "url": "https://www.centurylithium.com/news/2026/century-lithium-files-technical-report-on-the-feasibility-study-for-the-angel-island-lithium-project-nevada"
+    }
+  },
+  {
+    "name": "Pine Brine Unit（Arkansas）",
+    "company": "ExxonMobil",
+    "country": "美国",
+    "kind": "矿端",
+    "feed": "Smackover 地下卤水 · DLE",
+    "product": "锂盐（具体商业产品待核）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "未披露/待核",
+    "actual": "尚无商业产量；不将试验样品视为商品产量",
+    "note": "公司确认已进行 Arkansas 地下卤水试验；商业化取决于最终投资决定。监管机构 2025 年核准 Pine Unit 范围，非商业产能。",
+    "region": "阿肯色州南部 Columbia / Lafayette",
+    "source": {
+      "title": "ExxonMobil Arkansas footprint",
+      "date": "网页未列发布日期",
+      "url": "https://lowcarbon.exxonmobil.com/about-us/community/our-footprint-in-arkansas"
+    }
+  },
+  {
+    "name": "Hell’s Kitchen Stage 1",
+    "company": "Controlled Thermal Resources（CTR）",
+    "country": "美国",
+    "kind": "矿端",
+    "feed": "地热卤水 · DLE",
+    "product": "氢氧化锂（规划）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "未披露/待核",
+    "actual": "尚无商业产量；不将试验样品视为商品产量",
+    "note": "2026-09-14 州水务监管 Section 401 申请公告明示一期用途；获许可前不可视为已生产。",
+    "region": "加利福尼亚州 Imperial County / Salton Sea",
+    "source": {
+      "title": "California Water Boards 401 申请公告",
+      "date": "2026-09-14",
+      "url": "https://www.waterboards.ca.gov/coloradoriver/water_issues/programs/401_certification/docs/2026/401pn-7a133175001.pdf#page=1"
+    },
+    "geo": {
+      "lat": 33.22731504,
+      "lon": -115.5807114,
+      "precision": "政府许可文件实际 Stage 1 地块",
+      "title": "401 PN - WDID 7A133175001",
+      "date": "2026-09-14",
+      "url": "https://www.waterboards.ca.gov/coloradoriver/water_issues/programs/401_certification/docs/2026/401pn-7a133175001.pdf#page=1"
+    }
+  },
+  {
+    "name": "Project ATLiS",
+    "company": "EnergySource Minerals",
+    "country": "美国",
+    "kind": "矿端",
+    "feed": "地热卤水 · DLE",
+    "product": "氢氧化锂（规划）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "未披露/待核",
+    "actual": "尚无商业产量；不将试验样品视为商品产量",
+    "note": "2025-03 DOE 完成环境评估；拟接入相邻 Hudson Ranch 1 地热设施，2026 新产量未核得。",
+    "region": "加利福尼亚州 Imperial County",
+    "source": {
+      "title": "DOE/EA-2279 Final Environmental Assessment",
+      "date": "2025-03-26",
+      "url": "https://www.energy.gov/nepa/doeea-2279-atlis-project-imperial-county-california"
+    },
+    "geo": {
+      "lat": 33.204583333,
+      "lon": -115.578833333,
+      "precision": "州环境文件实际厂址",
+      "title": "California CEQA Notice of Completion",
+      "date": "2020",
+      "url": "https://files.ceqanet.lci.ca.gov/266414-2/attachment/CchMo3j9Ac1uFNC_xddGBi4ei-GE6dlA8ahXdk6TRp_rDe_KI2E5ssZ5xz2fdC5ZhJV4M0db3iDuDLHQ0#page=1"
+    }
+  },
+  {
+    "name": "Green River Lithium",
+    "company": "Anson Resources",
+    "country": "美国",
+    "kind": "矿端",
+    "feed": "地下含锂卤水 · DLE",
+    "product": "电池级碳酸锂",
+    "status": "开发",
+    "capacity": "10,000 吨/年（许可计划）",
+    "resource": "未披露/待核",
+    "actual": "试产样品纯度99.6%；商业吨数未核得",
+    "note": "2026Q3 报告披露最后主要政府许可 SMO 获批，DFS 预计 2027Q1；Wogen / Xcelsior 非约束性融资/包销 MoU，不等同真实贸易。",
+    "region": "犹他州 Green River",
+    "source": {
+      "title": "Anson ASX 2026 年 9 月季度活动报告",
+      "date": "2026-11",
+      "url": "https://company-announcements.afr.com/asx/asn/b0d77cd8-d320-11f1-a069-b6b1a9c70e34.pdf#page=1"
+    },
+    "relations": [
+      {
+        "target": "Wogen / Xcelsior",
+        "type": "意向包销",
+        "note": "非约束性 MOU，拟 2,000–6,000 tpa LCE，约 2029/2030，非当前交易",
+        "title": "Anson 2026Q3",
+        "date": "2026-11",
+        "url": "https://company-announcements.afr.com/asx/asn/b0d77cd8-d320-11f1-a069-b6b1a9c70e34.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "name": "Paradox Lithium",
+    "company": "Anson Resources",
+    "country": "美国",
+    "kind": "矿端",
+    "feed": "地下含锂、溴卤水",
+    "product": "碳酸锂（规划）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "JORC 指示 366,737 t LCE、推断 1,137,500 t LCE（项目官网）",
+    "actual": "尚无商业产量；不将试验样品视为商品产量",
+    "note": "该矿权与 Green River 分立，资源量不是可开采储量或年产量。",
+    "region": "犹他州 Paradox Basin",
+    "source": {
+      "title": "Anson Paradox Lithium Project",
+      "date": "网页未列发布日期",
+      "url": "https://www.ansonresources.com/paradox_lithium_project/"
+    }
+  },
+  {
+    "name": "Carolina Lithium",
+    "company": "Elevra Lithium（原 Piedmont Lithium）",
+    "country": "美国",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石精矿；氢氧化锂（规划一体化）",
+    "status": "开发",
+    "capacity": "2023 TRS 稳产年均精矿 242,000 吨（历史估算，待更新）",
+    "resource": "未披露/待核",
+    "actual": "尚无商业产量；不将试验样品视为商品产量",
+    "note": "2026-11-17 获最后法定空气许可证；公司将重新开展范围研究，不等于 FID。历史设计来源：https://www.sec.gov/Archives/edgar/data/1728205/000114036124022671/ny20021375x3_ars.pdf#page=51",
+    "region": "北卡罗来纳州 Gaston County",
+    "source": {
+      "title": "Elevra 获 Carolina Lithium 空气许可（SEC）",
+      "date": "2026-11-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739016/000114036126044536/ef20085856_6k.htm"
+    },
+    "geo": {
+      "lat": 35.3888889,
+      "lon": -81.2888889,
+      "precision": "2024 年报实际矿权中心",
+      "title": "Piedmont 2024 annual report",
+      "date": "2024",
+      "url": "https://www.sec.gov/Archives/edgar/data/1728205/000114036124022671/ny20021375x3_ars.pdf#page=51"
+    }
+  },
+  {
+    "name": "Kings Mountain Lithium Mine",
+    "company": "Albemarle",
+    "country": "美国",
+    "kind": "矿端",
+    "feed": "锂辉石",
+    "product": "锂辉石精矿",
+    "status": "开发",
+    "capacity": "420,000 吨精矿/年（DOE 拟建选矿厂）",
+    "resource": "未披露/待核",
+    "actual": "尚无商业产量；不将试验样品视为商品产量",
+    "note": "2026-03-30 DOE 最终环境评估及 FONSI 发布；规划精矿产能，不计 2026 实际。该矿与现有锂盐厂按独立环节统计。",
+    "region": "北卡罗来纳州 Kings Mountain",
+    "source": {
+      "title": "DOE/EA-2265 最终环境评估",
+      "date": "2026-03-30",
+      "url": "https://www.energy.gov/nepa/doeea-2265-kings-mountain-lithium-mine-project-city-kings-mountain-nc"
+    },
+    "geo": {
+      "lat": 35.2126,
+      "lon": -81.3569,
+      "precision": "DOE 环评项目区地图中心概略",
+      "title": "DOE Draft EA project maps",
+      "date": "2025-01",
+      "url": "https://www.energy.gov/sites/default/files/2025-01/draft-ea-app3-2265-albemarle-25-01.pdf#page=7"
+    }
+  },
+  {
+    "name": "Kings Mountain Chemical Plant",
+    "company": "Albemarle",
+    "country": "美国",
+    "kind": "冶炼端",
+    "feed": "锂中间品",
+    "product": "电池级氢氧化锂；高纯/药用碳酸锂；氯化锂等",
+    "status": "生产",
+    "capacity": "未披露/待核",
+    "resource": "未披露/待核",
+    "actual": "项目级 2026 年实际吨数未核得",
+    "note": "公司美国关键矿产页面明确在 Kings Mountain 生产锂盐；与拟重启的矿山不同，未将矿端设计吨计入盐端。",
+    "region": "北卡罗来纳州 Kings Mountain",
+    "source": {
+      "title": "Albemarle Critical Minerals",
+      "date": "网页未列发布日期",
+      "url": "https://www.albemarle.com/us/en/critical-minerals"
+    }
+  },
+  {
+    "name": "Bessemer City Plant",
+    "company": "Rio Tinto（原 Arcadium/Livent）",
+    "country": "美国",
+    "kind": "冶炼端",
+    "feed": "锂盐及锂中间品",
+    "product": "一水氢氧化锂、药用碳酸锂及特种锂产品",
+    "status": "生产",
+    "capacity": "氢氧化锂 15,000 吨/年（公司设施说明）",
+    "resource": "未披露/待核",
+    "actual": "项目级 2026 年实际吨数未核得",
+    "note": "Rio Tinto 持有设施；产品不同，禁止将全部特种锂品类与氢氧化锂产能相加。",
+    "region": "北卡罗来纳州 Bessemer City",
+    "source": {
+      "title": "Rio Tinto Bessemer City operational site",
+      "date": "网页未列发布日期",
+      "url": "https://www.riotinto.com/operations/us/bessemer-city"
+    }
+  },
+  {
+    "name": "Corpus Christi Lithium Refinery",
+    "company": "Tesla",
+    "country": "美国",
+    "kind": "冶炼端",
+    "feed": "锂辉石精矿",
+    "product": "电池级氢氧化锂",
+    "status": "重启/爬坡",
+    "capacity": "未披露/待核",
+    "resource": "未披露/待核",
+    "actual": "2026-01 公司确认 pilot production，商品实际吨数未核得",
+    "note": "公司 2025Q4 更新在 2026-01 披露已开始试产，不等同满产。未使用位于 Austin 的 Tesla 汽车厂坐标。",
+    "region": "得克萨斯州 Corpus Christi 附近",
+    "source": {
+      "title": "Tesla 2025Q4 Update（2026-01 披露）",
+      "date": "2026-01-28",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026003837/tsla-20260128-gen.pdf#page=11"
+    }
+  },
+  {
+    "name": "Freedom 1（Midland Basin）",
+    "company": "LibertyStream Infrastructure Partners",
+    "country": "美国",
+    "kind": "矿端",
+    "feed": "油气产出水 · DLE",
+    "product": "电池级/技术级碳酸锂",
+    "status": "开发",
+    "capacity": "最高 1,000 吨/年（铭牌设计）",
+    "resource": "未披露/待核",
+    "actual": "尚无商业产量；不将试验样品视为商品产量",
+    "note": "SEC 申报显示 2026 年 2 月达成 Select 协议，9月修订；预计 2027Q1 调试，不能当作 2026 商业供给。",
+    "region": "得克萨斯州 Howard County",
+    "source": {
+      "title": "LibertyStream 注册声明修订（SEC）",
+      "date": "2026-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/libertystream-sx1a2.htm"
+    },
+    "relations": [
+      {
+        "target": "Select Water Solutions",
+        "type": "原料供应",
+        "note": "在 Select 已有水处理/循环站部署碳酸锂设施，分期安排",
+        "title": "LibertyStream SEC 注册声明",
+        "date": "2026-12",
+        "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/libertystream-sx1a2.htm"
+      }
+    ]
+  },
+  {
+    "name": "TLC Lithium",
+    "company": "American Lithium",
+    "country": "美国",
+    "kind": "矿端",
+    "feed": "沉积型锂黏土",
+    "product": "锂盐（规划）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "未披露/待核",
+    "actual": "尚无商业产量；不将试验样品视为商品产量",
+    "note": "截至 2026-08-31 的 MD&A 展示实际矿权及 2025 资源轮廓；未核得新建设决定。",
+    "region": "内华达州 Nye County",
+    "source": {
+      "title": "American Lithium MD&A（2026-08-31 期末）",
+      "date": "2026-10",
+      "url": "https://americanlithiumcorp.com/wp-content/uploads/2026/10/American-Lithium-Corp-2027-Q2-2026-08-31-MDA-Final.pdf#page=6"
+    },
+    "geo": {
+      "lat": 38.1658333,
+      "lon": -117.2955556,
+      "precision": "NI 43-101 技术报告矿权概略中心",
+      "title": "TLC NI 43-101 Technical Report",
+      "date": "2025-03-31",
+      "url": "https://minedocs.com/29/TLC-MR-02072024.pdf#page=8"
+    }
+  },
+  {
+    "name": "Tonopah Flats",
+    "company": "American Battery Technology Company（ABTC）",
+    "country": "美国",
+    "kind": "矿端",
+    "feed": "沉积型锂黏土",
+    "product": "电池级一水氢氧化锂（规划）",
+    "status": "开发",
+    "capacity": "30,000 吨/年 LiOH·H₂O（2025 PFS）",
+    "resource": "未披露/待核",
+    "actual": "尚无商业产量；不将试验样品视为商品产量",
+    "note": "BLM 2026-07-20 更新环评文件准备中；预计 2027 EIS/ROD 为计划。设计取自 2025 PFS，公司项目页：https://americanbatterytechnology.com/tonopah-flats/",
+    "region": "内华达州 Esmeralda / Nye",
+    "source": {
+      "title": "BLM Tonopah Flats 项目档案",
+      "date": "2026-07-20",
+      "url": "https://eplanning.blm.gov/Project-Home/?id=05FA85CF-6276-F111-AB0D-001DD803D7D3"
+    }
+  },
+  {
+    "name": "Zeus Lithium",
+    "company": "Noram Lithium",
+    "country": "美国",
+    "kind": "矿端",
+    "feed": "沉积型锂黏土",
+    "product": "碳酸锂（研究中）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "2024-05-15 生效资源：指示 2.987 Mt LCE、推断 1.375 Mt LCE",
+    "actual": "尚无商业产量；不将试验样品视为商品产量",
+    "note": "2026-11-25 公司披露冶金研究进一步推进，100%持有（受1%总收入特许权约束）；资源为2024历史估算。资源报告见：https://noramlithiumcorp.com/site/assets/files/4072/nrm-investor-presentation-november-2-2026.pdf#page=3",
+    "region": "内华达州 Clayton Valley",
+    "source": {
+      "title": "Noram Advances Zeus Project",
+      "date": "2026-11-25",
+      "url": "https://noramlithiumcorp.com/news/2026/noram-advances-zeus-project-with-expanded-metallurgical-program-targeting-lithium-optimization-and-potential-high-value/"
+    }
+  },
+  {
+    "name": "Franklin Project（East Texas）",
+    "company": "Standard Lithium / Equinor",
+    "country": "美国",
+    "kind": "矿端",
+    "feed": "Smackover 地下卤水 · DLE",
+    "product": "锂盐（PEA）",
+    "status": "开发",
+    "capacity": "未披露/待核",
+    "resource": "2026 PEA：指示 1.771 Mt LCE，推断 2.128 Mt LCE",
+    "actual": "尚无商业产量；不将试验样品视为商品产量",
+    "note": "2026-09 PEA 随后在10月提交技术报告；公司东得州资产中唯一已明确资源量的项目。资源数据：https://www.standardlithium.com/projects/smackover/east-texas/",
+    "region": "得克萨斯州东北部",
+    "source": {
+      "title": "SEC Franklin 项目 2026 年技术报告",
+      "date": "2026-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1537137/000110465926117441/tm2627706d1_ex99-1.htm"
+    },
+    "relations": [
+      {
+        "target": "Equinor",
+        "type": "股权",
+        "note": "Smackover Lithium JV 参与 Franklin 评估",
+        "title": "Franklin PEA 项目公告",
+        "date": "2026-09-08",
+        "url": "https://www.standardlithium.com/news/smackover-lithium-announces-positive-preliminary-economic-assessment-for-the-franklin-project-its-first-lithium-project-in-east-texas"
+      }
+    ]
+  }
+]
